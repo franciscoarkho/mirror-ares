@@ -1,0 +1,6 @@
+GENERAL
+ 6
+GRIS
+ 6
+GUÍA
+ 6,8

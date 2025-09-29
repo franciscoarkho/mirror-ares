@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="cbbAres.ws.svcCBBMuestras_V2" CodeBehind="svcCBBMuestras_V2.svc.cs" %>

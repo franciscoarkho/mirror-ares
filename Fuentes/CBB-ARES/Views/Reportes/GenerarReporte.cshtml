@@ -1,0 +1,191 @@
+﻿@model CBB_ARES.Models.ViewModels.SearchReportViewModel
+
+
+@{
+    ViewBag.Title = "Generar Reporte";
+}
+
+<h2>Generar Reporte</h2>
+
+<br />  
+<div class="container">
+    <form id="searchForm" action="/Reportes/exportToExcel" method="post">
+        <div class="form-horizontal">
+            <div class="col-md-10">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group form-inline">
+                            <div class="col-md-3"></div>
+                            <div class="col-md-1">
+                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                            </div>
+                            <div class="col-md-8">
+                                @Html.EditorFor(model => model.fromFecha, new { htmlAttributes = new { @class = "form-control" } })
+                                @Html.ValidationMessageFor(model => model.fromFecha, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <div class="col-md-3"></div>
+                            <div class="col-md-1">
+                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                            </div>
+                            <div class="col-md-8">
+                                @Html.EditorFor(model => model.toFecha, new { htmlAttributes = new { @class = "form-control" } })
+                                @Html.ValidationMessageFor(model => model.toFecha, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.centros, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("centros", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.centros, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.hormigon, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("hormigon", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.hormigon, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.grados, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("grados", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.grados, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.tipoHormigon, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("tipoHormigon", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.tipoHormigon, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.tamanoMax, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("tamanoMax", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.tamanoMax, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.nivelConfianza, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("nivelConfianza", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.nivelConfianza, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.cemento, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("cemento", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.cemento, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.conos, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("conos", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.conos, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.colocacion, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("colocacion", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.colocacion, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.edad, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("edad", null, htmlAttributes: new { @class = "form-control" })
+                                @Html.ValidationMessageFor(model => model.edad, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.numGuia, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.EditorFor(model => model.numGuia, new { htmlAttributes = new { @class = "form-control" } })
+                                @Html.ValidationMessageFor(model => model.numGuia, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.obra, htmlAttributes: new { @class = "control-label col-md-4" })
+                            <div class="col-md-8">
+                                @Html.DropDownList("obra", null, htmlAttributes: new { @class = "form-control" } )
+                                @Html.ValidationMessageFor(model => model.obra, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2 text-center">
+
+                <br /><br /><br /><br /><br /><br />
+
+                <div class="row">
+                    <a href="#" id="initField" style="width:130px;" class="btn btn-default">Limpiar Campos</a>
+                </div>
+                <br />
+                <div class="row">
+                    <a href="#" id="sendFields" style="width:130px;" class="btn btn-default">Consultar</a>
+                </div>
+                <br />
+                <div class="row">
+                    <button type="submit" href="#" id="exportFields" style="width:130px;" class="btn btn-default">Exportar</button>
+                    @*<a href="#" id="exportFields" style="width:130px;" class="btn btn-default">Exportar</a>*@
+                </div>
+            </div>
+        </div>
+    </form>
+
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div id="tableResults"></div>
+
+
+<div class="modal-loading"></div>
+<script src="~/Scripts/Reportes/generarReportes.js"></script>
+

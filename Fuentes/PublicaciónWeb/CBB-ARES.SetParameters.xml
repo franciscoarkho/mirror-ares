@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="IIS Web Application Name" value="CBB - ARES_V2" />
+  <setParameter name="ConnectionARESv2-Web.config Connection String" value="Data Source=10.249.41.6;Initial Catalog=AresBDQA;user id=e-ti;password=01,Inicio;Connection Timeout=60" />
+  <setParameter name="ConnectionCMD-Web.config Connection String" value="Data Source=10.249.41.6;Initial Catalog=AresBDQA;user id=e-ti;password=01,Inicio;Connection Timeout=60" />
+  <setParameter name="cbb_ares.DistribQuerys.lib.cmdSeries-Web.config Connection String" value="Data Source=10.249.41.6;Initial Catalog=AresBDQA;user id=e-ti;password=01,Inicio;Connection Timeout=60" />
+  <setParameter name="cbb_ares.DistribQuerys.lib.ares-Web.config Connection String" value="Data Source=10.249.41.6;Initial Catalog=AresBDQA;user id=e-ti;password=01,Inicio;Connection Timeout=60" />
+</parameters>

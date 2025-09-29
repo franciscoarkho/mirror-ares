@@ -1,0 +1,20 @@
+LA
+ 6,8,7,4,3
+LABORATORIO
+ 6
+LAS
+ 7,6
+LE
+ 7
+LISTA
+ 6,7
+LISTAR
+ 7,5
+LLEGADA
+ 6
+LO
+ 6
+LOS
+ 6,8,7,4
+LUEGO
+ 7,6,4,3,2

@@ -1,0 +1,92 @@
+﻿@model CBB_ARES.Models.Certificado
+
+@{
+    ViewBag.Title = "Modificar";
+}
+
+<h2>Modificar</h2>
+
+@using (Html.BeginForm("Edit", "Certificados", FormMethod.Post, new { @class = "lab_form", enctype = "multipart/form-data", idLab = ViewBag.idLab }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        <h4>Certificado</h4>
+        <hr />
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        @Html.HiddenFor(model => model.id)
+
+        <div class=" row form-group certificados" id="certificado">
+            <div class="col-md-10">
+                <div class="row">
+                    <label class="control-label col-md-2" for="certif">Archivo del certificado</label>
+                    <div class="col-md-4">
+                        <input type='file' name='certificadoLabFile' id='certif' class="certifField single-line" />
+                        <span class="field-validation-valid text-danger" data-valmsg-for="certif" data-valmsg-replace="true"></span>
+                    </div>
+
+                    @Html.LabelFor(model => model.nombre, htmlAttributes: new { @class = "control-label col-md-2" })
+                    <div class="col-md-4">
+                        @Html.EditorFor(model => model.nombre, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model => model.nombre, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2"></div>
+            <input type="text" value="@ViewBag.idLab" name="idLab" style="display:none;" />
+
+        </div>
+
+        <div class="col-xs-12" style="height:20px;"></div>
+        <div class="btn-group">
+            <input type="submit" value="Modificar" class="btn btn-default" />
+            <a href="@Url.Action("Index","Certificados",new { idLab = ViewBag.idLab })" class="btn btn-default">Volver a lista</a>
+        </div>
+    </div>
+}
+<script>
+    var extensionInputFile = "";
+    var idInputFile = "";
+    var maxInputFile = 0;
+    var nameInputFile = "";
+    var inputFile = "";
+    $('input[type=file]').change(function () {
+        inputFile = $(this)[0];
+        if (inputFile.files && inputFile.files[0]) {
+            nameInputFile = inputFile.files[0].name;
+            extensionInputFile = nameInputFile.substr((nameInputFile.lastIndexOf('.') + 1));
+            if (extensionInputFile == 'pdf') {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxCertificado"] * 1024;
+            } else {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxFoto"] * 1024;
+            }
+            if ($(this).get(0).files[0].size > maxInputFile) {
+                idInputFile = $(this).attr('id')
+                $('span[data-valmsg-for="' + idInputFile + '"]').html('El archivo debe tener un tamaño menor a ' + (maxInputFile / 1048576) + ' MB');
+                $(this).val(null);
+            }
+        }
+    });
+</script>
+<script>
+    $(document).ready(function () {
+        $('#certif').change(function () {
+            var input = $(this)[0];
+            if (input.files && input.files[0]) {
+                var name_file = input.files[0].name;
+                var extension = name_file.substr((name_file.lastIndexOf('.') + 1));
+                if (extension != 'pdf') {
+                    resetFormInput($(input));
+                    $('span[data-valmsg-for="certif"]').html('El archivo debe tener un formato pdf.');
+                } else {
+                    $('span[data-valmsg-for="certif"]').html('');
+                }
+            }
+            function resetFormInput(e) {
+                e.wrap('<form>').closest('form').get(0).reset();
+                e.unwrap();
+            }
+        });
+    });
+
+</script>

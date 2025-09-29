@@ -1,0 +1,6 @@
+GENERAR
+ 5
+GRADO
+ 5
+GUÍA
+ 5

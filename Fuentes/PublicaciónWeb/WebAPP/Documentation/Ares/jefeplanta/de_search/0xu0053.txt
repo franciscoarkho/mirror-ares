@@ -1,0 +1,22 @@
+SE
+ 5,6,4,3
+SEGÚN
+ 6
+SER
+ 5
+SERÁN
+ 4
+SESION
+ 2
+SESIÓN
+ 4
+SIGA
+ 6,5
+SIGUIENTES
+ 6
+SISTEMA
+ 6,4,3
+SOBRE
+ 5,4
+SU
+ 5,3,2

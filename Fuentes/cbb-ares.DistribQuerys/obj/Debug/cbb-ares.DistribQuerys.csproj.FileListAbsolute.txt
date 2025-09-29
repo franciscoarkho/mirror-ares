@@ -1,0 +1,60 @@
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.pdb
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.Mvc.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.Razor.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Razor.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\Microsoft.Web.Infrastructure.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Deployment.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.xml
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.xml
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.resources.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.SqlServer.resources.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.csprojResolveAssemblyReference.cache
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\log4net.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\log4net.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.Mvc.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.Razor.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.resources.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.SqlServer.resources.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.csprojResolveAssemblyReference.cache
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\log4net.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\cbb-ares.DistribQuerys.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\log4net.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\System.Web.Mvc.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\System.Web.Razor.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Razor.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\Microsoft.Web.Infrastructure.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\System.Web.WebPages.Deployment.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.resources.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\bin\Debug\es\EntityFramework.SqlServer.resources.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.csproj.CoreCompileInputs.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.csproj.CopyComplete
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbb-ares.DistribQuerys\obj\Debug\cbb-ares.DistribQuerys.csprojAssemblyReference.cache

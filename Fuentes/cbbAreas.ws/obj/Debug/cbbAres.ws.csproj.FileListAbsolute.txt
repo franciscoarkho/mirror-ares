@@ -1,0 +1,32 @@
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\log4net.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\cbbAres.ws.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\cbbAres.ws.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\cbbAres.ws.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\EntityFramework.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\EntityFramework.SqlServer.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\log4net.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\WebGrease.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\Antlr3.Runtime.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\EntityFramework.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\EntityFramework.SqlServer.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\bin\log4net.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\obj\Debug\cbbAres.ws.csprojResolveAssemblyReference.cache
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\obj\Debug\cbbAres.ws.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\cbbAreas.ws\obj\Debug\cbbAres.ws.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\log4net.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\cbbAres.ws.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\cbbAres.ws.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\cbbAres.ws.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\EntityFramework.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\EntityFramework.SqlServer.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\log4net.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\WebGrease.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\Antlr3.Runtime.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\EntityFramework.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\EntityFramework.SqlServer.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\bin\log4net.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\obj\Debug\cbbAres.ws.csproj.CoreCompileInputs.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\obj\Debug\cbbAres.ws.csproj.CopyComplete
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\obj\Debug\cbbAres.ws.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\obj\Debug\cbbAres.ws.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\cbbAreas.ws\obj\Debug\cbbAres.ws.csprojAssemblyReference.cache

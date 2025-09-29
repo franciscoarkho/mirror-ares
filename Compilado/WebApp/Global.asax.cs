@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Claims;
+using System.Web;
+using System.Web.Helpers;
+using System.Web.Mvc;
+using System.Web.Optimization;
+using System.Web.Routing;
+using System.Data.Entity;
+
+namespace CBB_ARES
+{
+    public class MvcApplication : System.Web.HttpApplication
+    {
+
+
+        protected void Application_Start()
+        {
+            AreaRegistration.RegisterAllAreas();
+            FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
+            RouteConfig.RegisterRoutes(RouteTable.Routes);
+            BundleConfig.RegisterBundles(BundleTable.Bundles);
+            AntiForgeryConfig.UniqueClaimTypeIdentifier = ClaimTypes.NameIdentifier;
+        }
+        protected void Application_Error()
+        {
+
+            HttpContext ctx = HttpContext.Current;
+
+            System.Exception exe = ctx.Server.GetLastError();
+            if (exe.Message.Contains("undefined"))
+            {
+                return;
+            }
+            else
+            {
+
+                ctx.Response.End();
+            }
+
+        }
+    }
+}

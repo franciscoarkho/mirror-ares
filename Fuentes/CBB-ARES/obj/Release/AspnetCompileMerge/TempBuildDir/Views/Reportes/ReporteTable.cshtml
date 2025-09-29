@@ -1,0 +1,68 @@
+﻿@model System.Data.DataTable
+
+<style>
+    .display tbody tr:hover{
+        background-color:#c0c0c0;
+    }
+</style>
+   
+@*<div class="container">
+    <div class="fw-body">
+        <div class="content" style="overflow:auto; max-height:300px">
+            <div class="panel panel-default">*@
+                <table id="tableCRUD" class="display table nowrap" cellspacing="0" width="100%" style="font-size:10px" >
+                    <thead>
+                        <tr class="active">
+                            @foreach (System.Data.DataColumn col in Model.Columns)
+                            {
+                                <th>@col.Caption</th>
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (System.Data.DataRow row in Model.Rows)
+                        {
+                            <tr>
+                                @foreach (var cell in row.ItemArray)
+                                {
+                                    if (cell.ToString().Contains("/Content/") || cell.ToString().Contains("http"))
+                                    {
+                                        <td><a target="_blank" href="@cell.ToString()">Certificado</a></td>
+                                    }
+                                    else
+                                    {
+                                        <td>@cell.ToString()</td>
+                                    }
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+             @*</div>
+            </div>
+        </div>
+    </div>*@
+
+    <script>
+        $(document).ready(function () {
+            $('tr').each(function () {
+                var a = $('td:first', $(this)).text();
+                if (a == "Anulada") {
+                    $(this).attr('id', 'cancelado');
+                    $(this).attr('class', 'cancelado');
+                    $('.cancelado').css("background-color", "rgb(108, 171, 235)");
+                }
+            })
+        });
+        $(document).ready(function () {
+            $('#tableCRUD').DataTable({
+                "scrollY": 300,
+                "scrollX": true,
+                "paging": false,
+                "ordering": false,
+                "info": false,
+                "bFilter": false
+
+            });
+        });
+    </script>

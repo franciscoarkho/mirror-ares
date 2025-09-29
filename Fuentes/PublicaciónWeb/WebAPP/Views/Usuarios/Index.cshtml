@@ -1,0 +1,128 @@
+﻿@model IEnumerable<CBB_ARES.Models.Usuario>
+
+@{
+    ViewBag.Title = "Administrar usuarios";
+}
+
+<div id="alert_placeholder"></div>
+
+<h2>Administrar usuarios</h2>
+
+
+
+
+
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-3">
+            <a href="@Url.Action("Create","Usuarios")">
+                <figure>
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption>Agregar nuevo</figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="col-md-2 col-xs-3">
+            <a id="editUser" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deleteUser" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+            <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.usuario)
+                        </th>
+                        <th>
+                            Laboratorio
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.email)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.telefono)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.rol)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.estado)
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+            {
+                        <tr>
+                            <td><input name="sel" value="@Html.DisplayFor(modelItem => item.idUser)" type="checkbox" /></td>
+                            <td>
+                                <a href="/Usuarios/Details/@Html.DisplayFor(modelItem => item.idUser)">
+                                    @Html.DisplayFor(modelItem => item.usuario)
+                                </a>
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.laboratorio.razonSocial)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.email)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.telefono)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.rol)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.estado)
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/Usuarios/usuariosIndex.js"></script>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="btn-group">
+    <button class="btn btn-default" onclick="goBack()">Atrás</button>
+    @if (User.IsInRole("AdminLab"))
+    {
+        <a class="btn btn-default" href="/Laboratorios/Details/@ViewBag.idLab">Mi Laboratorio</a>
+    }
+    @if (User.IsInRole("AdminAres"))
+    {
+        <a class="btn btn-default" href="/Laboratorios/Index">Lista de laboratorios</a>
+    }
+</div>

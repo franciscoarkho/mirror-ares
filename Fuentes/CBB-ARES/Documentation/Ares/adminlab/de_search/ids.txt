@@ -1,0 +1,72 @@
+1
+ Página principal
+ index.html
+2
+ 1. Inicio De Sesion
+ inicio_de_sesion.html
+3
+ 2. Recuperar Clave
+ recuperar_clave.html
+4
+ 3. Ingreso Menu
+ ingreso_menu.html
+5
+ 3.1. Menu Administrador Laboratorio
+ menu_administrador_laboratorio.html
+6
+ 3.1.1. Administar Certificados
+ administar_certificados.html
+7
+ 3.1.1.1. Nuevo certificado
+ nuevo_certificado.html
+8
+ 3.1.1.2. Modificar Certificado 
+ modificar_certificado_.html
+9
+ 3.1.1.3. Eliminar Certificado
+ eliminar_certificado.html
+10
+ 3.1.2. Administrar Usuarios
+ administrar_usuarios.html
+11
+ 3.1.2.1. Crear Usuarios
+ crear_usuarios.html
+12
+ 3.1.2.2. Modificicar Usuario
+ modificicar_usuario.html
+13
+ 3.1.2.3. Eliminar Usuarios
+ eliminar_usuarios.html
+14
+ 3.2. Menu Ingreso Muestra
+ menu_ingreso_muestra.html
+15
+ 3.2.1. Ingresar Muestra
+ ingresar_muestra.html
+16
+ 3.2.2. Filtrar y listar muestras
+ filtrar_y_listar_muestras.html
+17
+ 3.2.2.1. Ficha de muestra
+ ficha_de_muestra.html
+18
+ 3.2.2.1.1. Anular muestra
+ anular_muestra.html
+19
+ 3.3. Menu Ingreso Resultados
+ menu_ingreso_resultados.html
+20
+ Ingreso Formulario
+ ingreso_formulario.html
+21
+ Ingreso Excel
+ ingreso_excel_1.html
+22
+ Ingreso Excel
+ ingreso_excel_2.html
+23
+ Ingreso Excel caso Actualización modo de ejempplo
+ ingreso_excel_caso_actualizacion_modo_de_ejempplo.html
+24
+ Ingreso Excel caso fallo modo de ejempplo
+ ingreso_excel_caso_fallo_modo_de_ejempplo.html

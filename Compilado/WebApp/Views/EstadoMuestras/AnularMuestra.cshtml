@@ -1,0 +1,74 @@
+﻿@model CBB_ARES.Models.EstadoMuestra
+
+@{
+    ViewBag.Title = "Anular Muestra";
+    
+}
+
+<h2>Anular Muestra</h2>
+
+@using (Html.BeginForm("AnularMuestra", "EstadoMuestras", null, FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    
+    <div class="form-horizontal">
+        <hr />
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.numeroMuestra, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                <div class="col-md-2" style="padding-top: 7px;"><label>@ViewBag.numeroMuestra</label></div>
+               
+            </div>
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(model => model.observacion, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+            @Html.TextAreaFor(model => model.observacion, new { @class = " col-md-12", Rows = "5", @style="max-width:100%" })
+            @Html.ValidationMessageFor(model => model.observacion, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.urlCertificado, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+
+              <input type="file" id="Anular" name="certAnulaMuestra" />
+                <span class="field-validation-valid text-danger" data-valmsg-for="certif" data-valmsg-replace="true"></span>
+            </div>
+        </div>
+
+             @Html.EditorFor(model => model.idMuestra, new { htmlAttributes = new { @Value = ViewBag.idMuestra, @style = "display: none;", @class = "form-control"} })
+
+        <div class="form-group btn-group">
+            <a href="@Url.Action("FichaMuestra","IngresoMuestra", new { id = ViewBag.idMuestra })" class="btn btn-default">Volver ficha muestra</a>
+            <input type="submit" value="Confirmar" id="boton" class="btn btn-default" />
+        </div>
+    </div>
+}
+<script>
+    var extensionInputFile = "";
+    var idInputFile = "";
+    var maxInputFile = 0;
+    var nameInputFile = "";
+    var inputFile = "";
+    $('input[type=file]').change(function () {
+        inputFile = $(this)[0];
+        if (inputFile.files && inputFile.files[0]) {
+            nameInputFile = inputFile.files[0].name;
+            extensionInputFile = nameInputFile.substr((nameInputFile.lastIndexOf('.') + 1));
+            if (extensionInputFile == 'pdf') {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxCertificado"] * 1024;
+            } else {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxFoto"] * 1024;
+            }
+            if ($(this).get(0).files[0].size > maxInputFile) {
+                idInputFile = $(this).attr('id')
+                $('span[data-valmsg-for="' + 'certif' + '"]').html('El archivo debe tener un tamaño menor a ' + (maxInputFile / 1048576) + ' MB');
+                $(this).val(null);
+            }
+        }
+    });
+</script> 
+<script src="~/Scripts/AnularMuestra/anular.js"></script>

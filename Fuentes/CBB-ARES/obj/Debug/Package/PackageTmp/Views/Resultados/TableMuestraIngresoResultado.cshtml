@@ -1,0 +1,44 @@
+﻿@model IEnumerable<CBB_ARES.Models.Muestra>
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content" style="overflow-x:auto">
+            <div hidden="hidden" id="numeroDePagina" value="@ViewBag.numeroDePagina"></div>
+                <div class="panel panel-default">
+                    <table class="table table-hover table-bordered">
+                        <thead>
+                            <tr class="active">
+                                <th></th>
+                                <th>#Muestra</th>
+                                <th>Fecha</th>
+                                <th>Guia despacho</th>
+                                <th>Obra</th>
+                                <th>Direccion Obra</th>
+                                <th>Nombre Cliente</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td><a class="targetProb"><input name="sel" value="@Html.DisplayFor(modelItem => item.idMuestra)" type="checkbox" /></a></td>
+                                    <td>@Html.DisplayFor(modelItem => item.numeroMuestra)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.fechaMuestra)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.guia.numeroGuia)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.guia.obra.nombreObra)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.guia.obra.direccionObra)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.guia.obra.nombreCliente)</td>
+
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div id="countMuestras">
+                <label>Cantidad de registros: @ViewBag.countMuestras</label>
+            </div>
+        </div>
+</div>
+
+<script src="~/Scripts/IngresoResultados/TableMuestraIngresoResultado.js"></script>

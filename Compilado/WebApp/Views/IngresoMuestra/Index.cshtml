@@ -1,0 +1,466 @@
+﻿@model CBB_ARES.Models.ViewModels.IngresoMuestraViewModel
+@{
+    ViewBag.Title = "Ingreso de muestra";
+}
+
+<style>
+.loader {
+  border: 10px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 10px solid #3498db;
+  width: 50px;
+  height:50px;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+
+@@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+</style>
+@if (User.IsInRole("AdminAres"))
+{
+	var y = Session["nombreLabRezagado"];
+	<h2>Ingreso de muestra rezagada para: @y </h2>
+}else{
+	<h2>Ingreso de muestra</h2>
+}
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+    @if (Model == null)
+    {
+        <div class="container">
+            <div class="form-horizontal">
+                <div class="row">
+                    <div class="form-group">
+                        <div class="col-md-2">
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                            @Html.LabelFor(model => model.guia.numeroGuia)
+                        </div>
+                        <div class="col-md-10">
+                            @Html.EditorFor(model => model.guia.numeroGuia, new { htmlAttributes = new { @class = "form-control", @max = "9999999999" } })
+                            @Html.ValidationMessageFor(model => model.guia.numeroGuia, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <div class="col-md-2">
+                            @Html.LabelFor(model => model.guia.fecha)
+                        </div>
+					@if (User.IsInRole("AdminAres"))
+					{
+                        <div class="col-md-10" >
+                            @Html.EditorFor(model => model.guia.fecha, new { htmlAttributes = new { @class = "form-control", @max = "9999999999" } })
+                        </div>
+					}else{
+                        <div class="col-md-10" >   
+                            @Html.DropDownList("guia.fecha", null, htmlAttributes: new { @class = "form-control", @style = "font-size:12px", @type = "date" })
+                            @*@Html.EditorFor(model => model.guia.fecha, new { htmlAttributes = new { @class = "form-control" } })*@
+                            @Html.ValidationMessageFor(model => model.guia.fecha, "", new { @class = "text-danger" })
+                        </div>					
+					}
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <div class="col-md-12" >
+                            <button type="button" id="btnNuevo" data-toggle="modal" href="#myModal" class="btn btn-default">Buscar</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+                <!-- Modal -->
+                <div id="myModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true" style="display:none;">
+                    <div class="modal-dialog" role="document">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                                <h4 class="modal-title" id="myModalLabel">Confirmacion</h4>
+                            </div>
+                            <div class="modal-body">
+                                <div id="cargaGuia">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--</div>-->
+
+            </div>
+    }
+    else
+    {
+
+        <div class="container">
+            <div class="form-horizontal">
+                <div class="row">
+                    <div class="form-group">
+                        <div class="col-md-12">
+                            <button class="btn btn-default" onclick="goBack()">Volver a buscar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr />
+        using (Html.BeginForm("Ingreso", "IngresoMuestra"))
+        {
+            <div class="col-xs-12" style="height:20px;"></div>
+            <div class="container">
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-3" style="font-weight: bold;padding-left: 0px;">
+                            # Gu&iacute;a Despacho:
+                        </div>
+                        <div class="col-md-3" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.guia.numeroGuia)
+                        </div>
+                        <div class="col-md-3" style="font-weight: bold;padding-left: 0px;">
+                            C&oacute;digo de Obra:
+                        </div>
+                        <div class="col-md-3" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.obra.codObra)
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="font-weight: bold;padding-left: 0px;">
+                            Empresa Constructora:
+                        </div>
+                        <div class="col-md-9" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.obra.nombreCliente)
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="font-weight: bold;padding-left: 0px;">
+                            Nombre de la obra:
+                        </div>
+                        <div class="col-md-9" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.obra.nombreObra)
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="font-weight: bold;padding-left: 0px;">
+                            Direcci&oacute;n obra:
+                        </div>
+                        <div class="col-md-9" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.obra.direccionObra),
+                            @Html.DisplayFor(model => model.guia.fecha)
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-2" style="font-weight: bold;padding-left: 0px;">
+                            Centro:
+                        </div>
+                        <div class="col-md-2" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.guia.Centro)
+                        </div>
+                        <div class="col-md-2" style="font-weight: bold;padding-left: 0px;">
+                            C&oacute;digo de Hormig&oacute;n:
+                        </div>
+                        <div class="col-md-1" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.guia.codigoHormigon)
+                        </div>
+                        <div class="col-md-2" style="font-weight: bold;padding-left: 0px;">
+                            Producto:
+                        </div>
+                        <div class="col-md-3" style="padding-left: 0px;">
+                           @Html.DisplayFor(model => model.guia.nombreProducto)
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-2" style="font-weight: bold;padding-left: 0px;">
+                            Cantidad:
+                        </div>
+                        <div class="col-md-2" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.guia.cantidad)
+                        </div>
+                        <div class="col-md-2" style="font-weight: bold;padding-left: 0px;">
+                            Operador Mixer:
+                        </div>
+                        <div class="col-md-6" style="padding-left: 0px;">
+                            @Html.DisplayFor(model => model.guia.chofer)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="form-horizontal" style="font-size:12px">
+                    <hr />
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                    <div class="row" style="width:100%; margin-top:20px">
+                        <div class="col-md-7" style="padding:0px 0px">
+                            <label class="col-md-4" style="padding:7px 10px 0px 0px">Fecha y Hora Muestra</label>
+                            <div class="col-md-5">
+                                @Html.EditorFor(model => model.muestra.fechaMuestra, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @required = "required", @min = Model.guia.fecha.ToString("yyyy-MM-dd"), @max = DateTime.Now.ToString("yyyy-MM-dd"), @Value= Model.guia.fecha } })
+                                @Html.ValidationMessageFor(model => model.muestra.fechaMuestra, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-3">
+                                @Html.EditorFor(model => model.muestra.horaMuestra, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @required = "required", @min = Model.guia.hr_salida_planta, @Value = Model.guia.hr_salida_planta } })
+                                @Html.ValidationMessageFor(model => model.muestra.horaMuestra, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                        <div class="col-md-2" style="padding:7px 10px 0px 0px">
+                            <label class="col-md-7" style="padding:0px 0px">Salida Planta: </label>
+                            <div class="col-md-5" style="padding:0px 0px">
+                                @Html.DisplayFor(model => model.guia.hr_salida_planta)
+                            </div>
+                        </div>
+                        <div class="col-md-3" style="padding:0px 0px">
+                            <label class="col-md-6" style="padding:7px 10px 0px 0px">Inicio Descarga</label>
+                            <div class="col-md-6">
+                                @Html.EditorFor(model => model.muestra.horaInicioDescrga, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px;padding-left: 5px;padding-right: 5px;", @required = "required", @min = Model.guia.hr_salida_planta , @Value = Model.guia.hr_salida_planta } })
+                                @Html.ValidationMessageFor(model => model.muestra.horaInicioDescrga, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.EditorFor(model => model.muestra.numeroMuestra, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "# Muestra"} })
+                            @Html.ValidationMessageFor(model => model.muestra.numeroMuestra, "", new { @class = "text-danger" })
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.Editor("tAmbiente", new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "T° Ambiente", @required = "required", @type = "number", @step = "0.01", min = "0", max = "100" } })
+                            @Html.ValidationMessage("tAmbiente", "", new { @class = "text-danger" })
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.Editor("tHormigon", new { htmlAttributes = new {@class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "T° Hormigon", @required = "required", @type = "number", @step = "0.01", min = "0", max = "100" } })
+                            @Html.ValidationMessage("tHormigon", "", new { @class = "text-danger" })
+                        </div>
+                        @*<div class="col-md-3" style="padding-top:10px">
+                            @Html.EditorFor(model => model.muestra.tipoCompactacion, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "Tipo Compactacion", @required = "required" } })
+                            @Html.ValidationMessageFor(model => model.muestra.tipoCompactacion, "", new { @class = "text-danger" })
+                        </div>*@
+                        <div class="col-md-3" style="padding-top:10px">
+                            <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.tipoCompactacion" id="muestra_tipoCompactacion">
+                                <option value="" disabled selected>Seleccione tipo Compactación</option>
+                                <option value="Vibrada">Vibrada</option>
+                                <option value="Apisonada">Apisonada</option>
+                                <option value="Otras">Otras</option>
+                            </select>
+                        </div>
+                        
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="padding-top:10px">
+                            <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.tipoProbeta" id="muestra_tipoProbeta">
+                                <option value="" disabled selected>Seleccione tipo probeta</option>
+                                <option value="Cúbica 20x20">Cúbica 20x20</option>
+                                <option value="Cúbica 15x15">Cúbica 15x15</option>
+                                <option value="Cilíndrica">Cilíndrica</option>
+                                <option value="Viga">Viga</option>
+                                <option value="Rilem">Rilem</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.asentamiento" id="muestra_asentamiento">
+                                <option value="" disabled selected>Seleccione un asentamiento</option>
+                                @for (double asentamiento = 0; asentamiento < 80.1; asentamiento += 0.5)
+                                {
+                                <option value="@Math.Round(asentamiento, 1)">@Math.Round(asentamiento, 1)</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.aditivo" id="muestra_aditivo">
+                                <option value="" disabled selected>Seleccione un aditivo</option>
+                                <option value="Sin aditivo">Sin aditivo</option>
+                                <option value="Visocrete 5100">Visocrete 5100</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.curadoEnObra" id="muestra_curadoEnObra">
+                                <option value="" disabled selected>Seleccione un curado</option>
+                                <option value="Cubierta Plastica">Cubierta Plastica</option>
+                                <option value="Sol">Sol</option>
+                                <option value="Sombra">Sombra</option>
+                                <option value="Ciba">Ciba</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-10" style="padding-top:10px">
+                            @Html.TextAreaFor(model => model.muestra.ColocadoEn, new { @class = "form-control", @style = "width=100%; height: 72px;margin-right=0px;max-width:100%;resize:none", @placeholder = "Colocado en", @*@required = "required"*@ })
+                            @Html.ValidationMessageFor(model => model.muestra.ColocadoEn, "", new { @class = "text-danger" })
+                        </div>
+                        <div class="col-md-2" style="padding-top:10px">
+                            @Html.Editor("TaguaCiba", new { htmlAttributes = new {@class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "T° Agua Ciba", @disabled="disabled", @type = "number", @step = "0.01", min = "0", max = "100" } })
+                            @Html.ValidationMessage("TaguaCiba", "", new { @class = "text-danger" })
+                            <div class="row">
+                                <div class="col-md-12" style="padding-top:10px">
+                                    @Html.EditorFor(model => model.muestra.numeroCiba, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° Ciba", @disabled = "disabled" } })
+                                    @Html.ValidationMessageFor(model => model.muestra.numeroCiba, "", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3" style="padding-top:10px">
+                            <label class="control-label">Muestreado por: </label>
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.DropDownList("muestra.muestreadoPor", null, htmlAttributes: new { @class = "form-control", @style = "font-size:12px;height: 28px", @name = "muestra.muestreadoPor"})
+                            @Html.ValidationMessageFor(model => model.muestra.muestreadoPor, "", new { @class = "text-danger"})
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.EditorFor(model => model.muestra.horaLlegada, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "Hora Llegada", @Value = Model.guia.hr_salida_planta } })
+                            @Html.ValidationMessageFor(model => model.muestra.horaLlegada, "", new { @class = "text-danger" })
+                        </div>
+                        <div class="col-md-3" style="padding-top:10px">
+                            @Html.EditorFor(model => model.muestra.horaSalida, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "Hora salida", @Value = Model.guia.hr_salida_planta } })
+                            @Html.ValidationMessageFor(model => model.muestra.horaSalida, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-2" style="padding-top:10px">
+                            <label class="control-label">Solicitante: </label>
+                        </div>
+                        <div class="col-md-10" style="padding-top:10px">
+                            @Html.DropDownList("Muestras.solicitante", null, htmlAttributes: new { @class = "form-control", @style = "font-size:12px;height: 28px", @name = "Muestras.solicitante" })
+                            @Html.ValidationMessageFor(model => model.muestra.solicitante, "", new { @class = "text-danger"})
+                            <!--  <select class="form-control" style="font-size:12px;height: 28px" required="required" name="muestra.solicitante" id="muestra_solicitante">
+                                <option value="Hormigonera">Hormigonera</option>
+                                <option value="Constructora" selected>Constructora</option>
+                                <option value="Muestra interna">Frecuencia</option>
+                            </select>-->
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-8 col-xs-12" style="padding-top:10px">
+                            <label class="control-label col-md-4 col-xs-12">Ensayo Presenciado Por:</label>
+                            <div class="col-md-4 col-xs-6">
+                                <div class="col-md-9 col-xs-9">
+                                    <label class="control-label">Mixero</label>
+                                </div>
+                                <div class="col-md-3 col-xs-3">
+                                    @Html.EditorFor(model => model.muestra.mixero, new { htmlAttributes = new { @class = "form-control", @style = "max-height:20px; min-width:15px", @*@required = "required"*@ } })
+                                    @Html.ValidationMessageFor(model => model.muestra.mixero, "", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-xs-6">
+                                <div class="col-md-9 col-xs-9">
+                                    <label class="control-label">Resp. Obra</label>
+                                </div>
+                                <div class="col-md-3 col-xs-3">
+                                    @Html.EditorFor(model => model.muestra.responsableObra, new { htmlAttributes = new { @class = "form-control", @style = "max-height:20px; min-width:15px", @*@required = "required"*@ } })
+                                    @Html.ValidationMessageFor(model => model.muestra.responsableObra, "", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-xs-12" style="padding-top:10px">
+                            <div class="col-md-6 col-xs-6 control-label" style="padding-right:0px; text-align:right">
+                                <label> Muestra se extrae a </label>
+                            </div>
+                            <div class="col-md-3 col-xs-3" style="text-align:right; padding-left:0px; margin:0px 0px">
+                                @Html.EditorFor(model => model.muestra.muestraSeExtraeA, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px;max-width:70px", @required = "required", @min = 1,max=10 } })
+                                @Html.ValidationMessageFor(model => model.muestra.muestraSeExtraeA, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-2 col-xs-3 control-label" style="padding-left:0px;text-align:left">
+                                <label> m3</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" style="padding-top:10px">
+                        <div class="col-md-7">
+                            <div class="col-md-2 col-md-offset-1" style="padding-bottom:10px">
+                                @Html.EditorFor(model => model.muestra.NumeroCono, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° cono", @*@required = "required"*@ } })
+                                @Html.ValidationMessageFor(model => model.muestra.NumeroCono, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-2" style="padding-bottom:10px">
+                                @Html.EditorFor(model => model.muestra.NumeroTermometro, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° termometro", @*@required = "required"*@ } })
+                                @Html.ValidationMessageFor(model => model.muestra.NumeroTermometro, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-2" style="padding-bottom:10px">
+                                @Html.EditorFor(model => model.muestra.NumeroFlexometro, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° flexometro", @*@required = "required"*@ } })
+                                @Html.ValidationMessageFor(model => model.muestra.NumeroFlexometro, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-2" style="padding-bottom:10px">
+                                @Html.EditorFor(model => model.muestra.NumeroVibra, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° vibracion", @*@required = "required"*@ } })
+                                @Html.ValidationMessageFor(model => model.muestra.NumeroVibra, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-2" style="padding-bottom:10px">
+                                @Html.EditorFor(model => model.muestra.NumeroSonda, new { htmlAttributes = new { @class = "form-control", @style = "font-size:12px;height: 28px", @placeholder = "N° Sonda", @*@required = "required"*@ } })
+                                @Html.ValidationMessageFor(model => model.muestra.NumeroSonda, "", new { @class = "text-danger" })
+                            </div>
+                            @Html.TextAreaFor(model => model.muestra.observaciones, new { @class = "form-control col-md-12", @style = "width=100%; height: 200px;margin-right=0px;max-width:100%;resize:none", @placeholder = "Observaciones", @*@required = "required"*@ })
+                            @Html.ValidationMessageFor(model => model.muestra.observaciones, "", new { @class = "text-danger" })
+                        </div>
+                        <div class="col-md-5">
+                            <div CLlass="row" style="background: #dedede;">
+                                @Html.Partial("Probetas")
+                            </div>
+                        </div>
+                    </div>
+@Html.HiddenFor(model => model.guia.fecha)
+@Html.HiddenFor(model => model.guia.nv)
+@Html.HiddenFor(model => model.guia.numeroGuia)
+@Html.HiddenFor(model => model.guia.hr_salida_planta)
+@Html.HiddenFor(model => model.guia.codigoHormigon)
+@Html.HiddenFor(model => model.guia.nombreProducto)
+@Html.HiddenFor(model => model.guia.Centro)
+@Html.HiddenFor(model => model.guia.chofer)
+@Html.HiddenFor(model => model.guia.numeroCamion)
+@Html.HiddenFor(model => model.guia.cantidad)
+@Html.Hidden("muestra.observacionConfirmacion")
+@Html.HiddenFor(model => model.obra.codCliente)
+@Html.HiddenFor(model => model.obra.nombreCliente)
+@Html.HiddenFor(model => model.obra.rutCliente)
+@Html.HiddenFor(model => model.obra.nombreObra)
+@Html.HiddenFor(model => model.obra.direccionObra)
+@Html.HiddenFor(model => model.obra.codObra)
+                    <div class="form-group">
+                        <div class="col-md-offset-2 col-md-10">
+                            <input type="submit" value="Ingresar" class="btn btn-default" />
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        }
+   }
+
+@section scripts {
+<script src="~/Scripts/IngresoMuestra/Confirmacion.js"></script>
+<script src="~/Scripts/jquery.min.js"></script>
+<script src="~/Scripts/jquery-ui.js"></script>
+<script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+<script src="~/Scripts/Calendario/calendario.js"></script>
+<link rel="stylesheet" href="~/Content/bootstrap.min.css">
+<script src="~/Scripts/jquery-1.12.4.min.js"></script>
+<script src="~/Scripts/bootstrap.min.3.3.6.js"></script>
+
+
+ <script>
+     $(document).ready(function () {
+
+         $("form").removeAttr("novalidate", "novalidate");
+         $("#muestra_curadoEnObra").change(function () {
+             if ($("#muestra_curadoEnObra").val() == "Ciba") {
+                 $("#TaguaCiba").removeAttr("disabled")
+                 $("#muestra_numeroCiba").removeAttr("disabled")
+                 $("#TaguaCiba").attr("required", "required")
+                 $("#muestra_numeroCiba").attr("required", "required")
+             } else {
+                 $("#TaguaCiba").attr("disabled", "disabled")
+                 $("#muestra_numeroCiba").attr("disabled", "disabled")
+                 $("#TaguaCiba").removeAttr("required", "required")
+                 $("#muestra_numeroCiba").removeAttr("required", "required")
+             }
+         });
+     });
+</script>
+
+}

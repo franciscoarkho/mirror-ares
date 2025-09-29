@@ -1,0 +1,197 @@
+﻿@model IEnumerable<CBB_ARES.Models.Muestra>
+@{
+    ViewBag.Title = "Ingreso de resultados";
+}
+
+<div id="alert_placeholder"></div>
+
+<div style="display:none" id="numberOfPages" value="@ViewBag.numberOfPage"></div>
+
+<h2>Ingreso de resultados</h2>
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="container">
+    <div class="col-md-2"></div>
+    <div class="col-md-4">
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon" style="width:70px;">
+                    Desde:
+                </span>
+                <input type="date" id="dateFrom" class="form-control" value="@ViewBag.fechaAntes.ToString("yyyy/MM/dd")"/><!--desde-->
+                <span class="input-group-addon">
+                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                </span>
+            </div>
+            <input type="text" id="fechaInicio" hidden="hidden"/>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon" style="width:70px;">
+                    hasta:
+                </span>
+                <input type="date" id="dateTo" class="form-control" value="@DateTime.Now.ToString("yyyy/MM/dd")" />
+                <span class="input-group-addon" style="text-align:left"><!--hasta-->
+                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                </span>
+            </div>
+            <input type="text" id="fechaTermino" hidden="hidden"/>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon">
+                    <a id="searchFromDate">
+                        <i class="fa fa-search"></i><!--buscar fecha inicio y hasta-->
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="row">
+            <div class="form-group form-inline">
+                <input type="number" id="numSearch" class="form-control text-box single-line" placeholder="código de Obra" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon">
+                    <a id="searchObra"><!--ancla para buscar pot obra-->
+                        <i class="fa fa-search"></i><!--bucar por obra-->
+                    </a>
+                </span>
+            </div>
+            <input type="text" id="codigoObra" hidden="hidden" value=""/>
+        </div>
+    </div>
+    <div class="col.md-2"></div>   
+ </div>
+
+<br />
+<!---->
+<div id="page">
+    @Html.Partial("TableMuestraIngresoResultado", Model)
+</div>
+
+<br />
+
+<div id="paginationBtns" style="float:right;" class="btn-group"></div>
+
+<br />
+<!--lista de muestras-->
+<div id="TableProbetasMuestra">
+
+</div>
+
+
+<div class="modal-loading"></div>
+<div>
+    @Html.Hidden("minResistencia")
+    @Html.Hidden("maxResistencia")
+    @Html.Hidden("minDensidad")
+    @Html.Hidden("maxDensidad")
+</div>
+<script>
+    function makePagination(urlActionController) {
+    var $body = $('body');
+    var numPages = $('#numberOfPages').attr('value');
+    var codObra = $('#codigoObra').val();
+    var currentPage = 1;
+    var fInicio = $('#fechaInicio').val();
+    var fTermino = $('#fechaTermino').val();
+    if (numPages > 1) {
+        $('#paginationBtns').append('<button type="button" id="previousPage" class="btn btn-default btn-page pageHelper">Anterior</button>');
+        for (var i = 0; i < numPages; i++) {
+            var r = i + 1;
+            $('#paginationBtns').append('<button type="button" id="page' + r + '" class="btn btn-default btn-page actionPage" data-page="' + r + '">' + r + '</button>');
+        }
+        $('#paginationBtns').append('<button type="button" id="nextPage" class="btn btn-default btn-page pageHelper">Siguiente</button>');
+        updatePages();
+    }
+    function updatePages() {
+        if (numPages > 9) {
+            $('.btn-page').hide();
+            $('.pageHelper').show();
+
+            for (var i = currentPage; i < currentPage + 3; i++) {
+                $('#page' + i).show();
+            }
+
+            for (var j = currentPage; j > currentPage - 3; j--) {
+                $('#page' + j).show();
+            }
+
+            $('#page' + 1).show();
+            $('#page' + numPages).show();
+
+            if (currentPage > 4) {
+                $('<button type="button" class="btn btn-default btn-page tmp" style="cursor:default;">...</button>').insertAfter('#page' + 1);
+            }
+
+            if (currentPage < numPages - 3) {
+                $('<button type="button" class="btn btn-default btn-page tmp" style="cursor:default;">...</button>').insertBefore('#page' + numPages);
+            }
+        }
+        $('.actionPage').each(function () {
+            $(this).css('background-color', 'white');
+            $(this).css('color', 'black');
+        });
+        $('#page' + currentPage).css('background-color', '#428bca');
+        $('#page' + currentPage).css('color', 'white');
+    }
+
+    $('#previousPage').on('click', function () {
+        if (currentPage > 1) {
+            $body.addClass("loading");
+            currentPage = currentPage - 1;
+            $.ajax({
+                url: urlActionController,
+                data: { number: currentPage, codObra: codObra, fInicio: fInicio, fTermino: fTermino },
+                method: 'get',
+                dataType: 'html',
+                success: function (data) {
+                    $('#page').html(data);
+                    $body.removeClass("loading");
+                }
+            });
+        }
+        updatePages();
+    });
+
+    $('#nextPage').on('click', function () {
+        if (currentPage < numPages) {
+            $body.addClass("loading");
+            currentPage = currentPage + 1;
+            $.ajax({
+                url: urlActionController,
+                data: { number: currentPage, codObra: codObra, fInicio: fInicio, fTermino: fTermino },
+                method: 'get',
+                dataType: 'html',
+                success: function (data) {
+                    $('#page').html(data);
+                    $body.removeClass("loading");
+                }
+            });
+        }
+        updatePages();
+    });
+
+    $('.actionPage').on('click', function () {
+        $body.addClass("loading");
+        currentPage = $(this).data('page');
+        updatePages();
+        $.ajax({
+            url: urlActionController,
+            data: { number: currentPage, codObra: codObra, fInicio: fInicio, fTermino: fTermino },
+            method: 'get',
+            dataType: 'html',
+            success: function (data) {
+                $('#page').html(data);
+                $body.removeClass("loading");
+            }
+        });
+    });
+}
+</script>
+<script src="~/Scripts/IngresoResultados/formPaso1.js"></script>
+<script src="~/Scripts/Calendario/calendario.js"></script>

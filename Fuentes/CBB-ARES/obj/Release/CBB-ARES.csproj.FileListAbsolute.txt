@@ -1,0 +1,95 @@
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.csproj.ResolveComReference.cache
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations._21072017.resources
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations.asd.resources
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations.abcd.resources
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.csproj.GenerateResource.Cache
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\ApplicationInsights.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\csc.exe
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\System.Collections.Immutable.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\System.Reflection.Metadata.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\vbc.exe
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\VBCSCompiler.exe
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\VBCSCompiler.exe.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\log4net.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.dll.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.pdb
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\EPPlus.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\System.ValueTuple.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.pdb
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.dll.config
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\EPPlus.xml
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.csprojResolveAssemblyReference.cache
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.dll
+C:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\ApplicationInsights.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\csc.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\System.Collections.Immutable.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\System.Reflection.Metadata.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\vbc.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\VBCSCompiler.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\roslyn\VBCSCompiler.exe.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\log4net.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\CBB-ARES.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\EPPlus.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\System.ValueTuple.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\cbb-ares.DistribQuerys.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\EPPlus.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.csprojResolveAssemblyReference.cache
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations._21072017.resources
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations.asd.resources
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB_ARES.Migrations.abcd.resources
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.csproj.GenerateResource.Cache
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\obj\Release\CBB-ARES.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\es\EntityFramework.resources.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\CBB-ARES\bin\es\EntityFramework.SqlServer.resources.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\ApplicationInsights.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\csc.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\vbc.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\VBCSCompiler.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\log4net.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\CBB-ARES.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\CBB-ARES.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\CBB-ARES.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\cbb-ares.DistribQuerys.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\EPPlus.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\System.ValueTuple.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\cbb-ares.DistribQuerys.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\cbb-ares.DistribQuerys.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\bin\EPPlus.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.csprojAssemblyReference.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB_ARES.Migrations._21072017.resources
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB_ARES.Migrations.asd.resources
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB_ARES.Migrations.abcd.resources
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.csproj.GenerateResource.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.csproj.CoreCompileInputs.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.csproj.CopyComplete
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\CBB-ARES\obj\Release\CBB-ARES.pdb

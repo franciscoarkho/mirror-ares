@@ -1,0 +1,91 @@
+﻿@model CBB_ARES.Models.CmdGuia
+@{
+    Layout = null;
+}
+@if (Model == null)
+{
+    <div class="resultado">
+        <p>No se encontraron resultados</p>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Volver a buscar</button>
+        </div>
+    </div>
+}
+else
+{
+    using (Html.BeginForm("Index", "IngresoMuestra", FormMethod.Post, new { @name = "obserConf" }))
+    {
+        //TODO ARNAUD: check style of this table
+        <div class="resultado"><!--div para remover formulario-->
+            <table class="table">
+                <tr>
+                    <th>Numero Guia:</th>
+                    <td>@Html.DisplayFor(model => model.guia)</td>
+                </tr>
+                <tr>
+                    <th>Fecha guia:</th>
+                    <td>@Html.DisplayFor(model => model.fecha)</td>
+                </tr>
+                <tr>
+                    <th>Codigo Hormigon:</th>
+                    <td>@Html.DisplayFor(model => model.cod_producto)</td>
+                </tr>
+                <tr>
+                    <th>Codigo Obra:</th>
+                    <td>@Html.DisplayFor(model => model.cod_obra)</td>
+                </tr>
+                <tr>
+                    <th>Numero Camion:</th>
+                    <td>@Html.DisplayFor(model => model.camion)</td>
+                </tr>
+                <tr>
+                    <td><button class="btn btn-default" data-dismiss="modal">Volver a buscar</button></td>
+                    <td><button type="submit" id="btn-confirmar" class="btn btn-default">Confirmar y continuar</button></td>
+                </tr>
+                <tr>
+                    <td>Confirmar con observaciones</td>
+                    <td><input type="checkbox" id="chb-observacion" value="Confirmar con observaciones" /></td>
+                </tr>
+                <tr>
+                    <th colspan="2">
+                        <textarea id="txt-observacion" name="obserConf" cols="30" rows="4" placeholder="Observaciones solo válidas cuando existan observaciones al código de hormigón y/o al # de camión."></textarea>
+                    </th>
+                </tr>
+            </table>
+            @Html.HiddenFor(model => model.fecha)
+            @Html.HiddenFor(model => model.guia)
+            @Html.HiddenFor(model => model.hr_salida_planta)
+            @Html.HiddenFor(model => model.direccion_obra)
+            @Html.HiddenFor(model => model.cod_producto)
+            @Html.HiddenFor(model => model.nom_prod)
+            @Html.HiddenFor(model => model.cod_obra)
+            @Html.HiddenFor(model => model.centro)
+            @Html.HiddenFor(model => model.chofer)
+            @Html.HiddenFor(model => model.camion)
+            @Html.HiddenFor(model => model.hr_carga)
+            @Html.HiddenFor(model => model.nom_clte)
+            @Html.HiddenFor(model => model.rut_clte)
+            @Html.HiddenFor(model => model.cod_cliente)
+            @Html.HiddenFor(model => model.cant)
+            @Html.HiddenFor(model => model.obra)
+        </div>
+    }
+}
+
+
+<script src="~/Scripts/jquery-1.10.2.js"></script>
+<script src="~/Scripts/jquery-1.10.2.min.js"></script>
+<script>
+    $(document).ready(function () {
+        $("#chb-observacion").click(function () {
+                if ($("#chb-observacion").is(":checked")) {
+                    $("#txt-observacion").attr("required","required")
+                } else {
+                    $("#txt-observacion").removeAttr("required")
+                }
+            });
+        });
+</script>
+
+
+    

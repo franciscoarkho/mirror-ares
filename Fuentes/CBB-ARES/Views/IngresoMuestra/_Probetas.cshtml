@@ -1,0 +1,104 @@
+﻿@model CBB_ARES.Models.Probeta
+
+<p>
+    @Html.ActionLink("Create New", "_Probetas")
+</p>
+
+<table class="table">
+    <tr>
+        <th></th>
+        <th>
+            # Probeta
+        </th>
+        <th>
+            Edad Ensayo
+        </th>
+
+
+    </tr>
+    @if (Model == null)
+    {
+    @Html.EditorFor(model => model.numeroProbeta, new { htmlAttributes = new { @class = "form-control" } })
+    @Html.ValidationMessageFor(model => model.numeroProbeta, "", new { @class = "text-danger" })
+    }
+    else
+    {
+
+        foreach (var item in Model.muestra.probeta)
+        {
+        <tr>
+
+            <td>
+                @Html.EditorFor(model => item.numeroProbeta, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => item.numeroProbeta, "", new { @class = "text-danger" })
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.edadEnsayo)
+            </td>
+
+            @*<td>
+                    @Html.ActionLink("Edit", "Edit", new { id=item.idProbeta }) |
+                    @Html.ActionLink("Details", "Details", new { id=item.idProbeta }) |
+                    @Html.ActionLink("Delete", "Delete", new { id=item.idProbeta })
+                </td>*@
+        </tr>
+        }
+    }
+</table>
+
+    <div class="container">
+        <div class="row stylish-panel text-center">
+
+            <div class="col-xs-4 col-md-4 col-lg-4 col-md-offset-1">
+                <a id="addPro" href="#">
+                    <figure>
+                        <i class="fa fa-plus fa-1x" aria-hidden="true"></i>
+                        <figcaption>Agregar nuevo</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-lg-4 ">
+                <a id="editPro" href="#">
+                    <figure>
+                        <i class="fa fa-pencil fa-1x" aria-hidden="true"></i>
+                        <figcaption>Modificar</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-lg-4 ">
+                <a id="deletePro" href="#">
+                    <figure>
+                        <i class="fa fa-times fa-1x" aria-hidden="true"></i>
+                        <figcaption>Eliminar</figcaption>
+                    </figure>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+
+@section script{
+ @*<script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>*@   
+    <script src="~/Scripts/probetaIndex.js"></script>
+    }
+
+
+@*<h4>Probeta</h4>
+    <hr />
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+    < class="form-group">
+        @Html.LabelFor(model => model.numeroProbeta, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.EditorFor(model => model.numeroProbeta, new { htmlAttributes = new { @class = "form-control" } })
+            @Html.ValidationMessageFor(model => model.numeroProbeta, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.edadEnsayo, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.EditorFor(model => model.edadEnsayo, new { htmlAttributes = new { @class = "form-control" } })
+            @Html.ValidationMessageFor(model => model.edadEnsayo, "", new { @class = "text-danger" })
+        </div>
+    </div>*@

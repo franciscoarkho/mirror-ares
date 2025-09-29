@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CBB-ARES", "CBB-ARES\CBB-ARES.csproj", "{C00700EC-0BD6-47C6-9452-7AD72D508AB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cbb-ares.DistribQuerys", "cbb-ares.DistribQuerys\cbb-ares.DistribQuerys.csproj", "{869DF5EF-493D-41BA-8801-321ABC72BA1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cbbAres.ws", "cbbAreas.ws\cbbAres.ws.csproj", "{5FA29948-6C59-4EDB-8ED9-ED33EDBEE014}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoblarDB", "PoblarDB\PoblarDB.csproj", "{6769F995-D5C1-43B9-BF50-C3928A6DA492}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C00700EC-0BD6-47C6-9452-7AD72D508AB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C00700EC-0BD6-47C6-9452-7AD72D508AB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C00700EC-0BD6-47C6-9452-7AD72D508AB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C00700EC-0BD6-47C6-9452-7AD72D508AB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{869DF5EF-493D-41BA-8801-321ABC72BA1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{869DF5EF-493D-41BA-8801-321ABC72BA1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{869DF5EF-493D-41BA-8801-321ABC72BA1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{869DF5EF-493D-41BA-8801-321ABC72BA1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FA29948-6C59-4EDB-8ED9-ED33EDBEE014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FA29948-6C59-4EDB-8ED9-ED33EDBEE014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FA29948-6C59-4EDB-8ED9-ED33EDBEE014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FA29948-6C59-4EDB-8ED9-ED33EDBEE014}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6769F995-D5C1-43B9-BF50-C3928A6DA492}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6769F995-D5C1-43B9-BF50-C3928A6DA492}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6769F995-D5C1-43B9-BF50-C3928A6DA492}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6769F995-D5C1-43B9-BF50-C3928A6DA492}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {372BE108-382C-4524-A5A4-DD66ADCC2EA6}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 1
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://172.31.7.36:8080/tfs/velromu
+		SccProjectUniqueName0 = CBB-ARES\\CBB-ARES.csproj
+		SccProjectName0 = CBB-ARES
+		SccAuxPath0 = http://172.31.7.36:8080/tfs/velromu
+		SccLocalPath0 = CBB-ARES
+		SccProvider0 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+	EndGlobalSection
+EndGlobal

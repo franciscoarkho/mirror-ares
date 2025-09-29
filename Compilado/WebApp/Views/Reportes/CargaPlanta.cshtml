@@ -1,0 +1,117 @@
+﻿@model CBB_ARES.Models.ViewModels.CargaPlantaViewModel
+
+@{
+    ViewBag.Title = "Carga planta según la guía de despacho";
+}
+
+<h2>Carga en planta seg&uacute;n la gu&iacute;a de despacho</h2>
+
+<br />
+<div class="row">
+    <div class="col-md-6">
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.numeroGuia)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.numeroGuia)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.fecha)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.fecha)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.horaInicio)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.horaInicio)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.horaTermino)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.horaTermino)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.hormigon)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.hormigon)
+            </dd>
+
+        </dl>
+    </div>
+    <div class="col-md-6">
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.centro)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.centro)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.planta)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.planta)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.cantidadCarga)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.cantidadCarga)
+            </dd>
+
+        </dl>
+    </div>
+</div>
+
+<div class="panel panel-default">
+    <table class="table table-hover table-bordered">
+        <thead>
+            <tr class="active">
+                <th class="col-sm-4">Componente</th>
+                <th class="col-sm-1">Carga exigida</th>
+                <th class="col-sm-1">Carga real</th>
+                <th class="col-sm-1">Variaci&oacute;n</th>
+                <th class="col-sm-1">Carga exigida unitaria</th>
+                <th class="col-sm-1">Carga real unitaria</th>
+                <th class="col-sm-1">Cantidad actual</th>
+                <th class="col-sm-1">Porcentaje humedad</th>
+                <th class="col-sm-1">Tipo carga</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var componente in Model.componentes)
+            {
+                <tr>
+                    <td>@componente.nombre</td>
+                    <td class="text-right">@componente.cargaExigida</td>
+                    <td class="text-right">@componente.cargaReal</td>
+                    <td class="text-right">@componente.variacion</td>
+                    <td class="text-right">@componente.cargaExigidaUnitaria</td>
+                    <td class="text-right">@componente.cargaRealUnitaria</td>
+                    <td class="text-right">@componente.cantidadActual</td>
+                    <td class="text-right">@componente.porcentajeHumedad</td>
+                    <td>@componente.tipoCarga</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

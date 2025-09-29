@@ -1,0 +1,12 @@
+B
+ 5
+BEBE
+ 5
+BOTONES
+ 5
+BOTÓN
+ 3,2
+BUSCAR
+ 5
+BÚSQUEDA
+ 5

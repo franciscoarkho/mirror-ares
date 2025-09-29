@@ -1,0 +1,46 @@
+﻿@model IEnumerable<CBB_ARES.Models.ViewModels.MuestraViewModel>
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content" style="overflow-x:auto">
+            @*<div class="panel panel-default">*@
+                <table  class="table table-hover table-bordered" cellspacing="0">
+                    <thead>
+                        <tr class="active">
+                            <th>@Html.DisplayNameFor(model => model.numMuestra)</th>
+                            <th>@Html.DisplayNameFor(model => model.fecha)</th>
+                            <th>@Html.DisplayNameFor(model => model.codGuiDespacho)</th>
+                            <th>@Html.DisplayNameFor(model => model.nameObra)</th>
+                            <th>@Html.DisplayNameFor(model => model.direccionObra)</th>
+                            <th>@Html.DisplayNameFor(model => model.nameEmpresa)</th>
+                            <th>@Html.DisplayNameFor(model => model.estado)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                    {
+                    <tr>
+                        <td>
+                            <a class="fichaMuestraLink" href="/IngresoMuestra/FichaMuestra/@Html.DisplayFor(modelItem => item.idMuestra)">
+                                @Html.DisplayFor(modelItem => item.numMuestra)
+                            </a>
+                        </td>
+                        <td>@Html.DisplayFor(modelItem => item.fecha)</td>
+                        <td>@Html.DisplayFor(modelItem => item.codGuiDespacho)</td>
+                        <td>@Html.DisplayFor(modelItem => item.nameObra)</td>
+                        <td>@Html.DisplayFor(modelItem => item.direccionObra)</td>
+                        <td>@Html.DisplayFor(modelItem => item.nameEmpresa)</td>
+                        <td>@Html.DisplayFor(modelItem => item.estado)</td>
+                    </tr>
+                    }
+                    </tbody>
+                </table>
+            @*</div>*@
+        </div>
+        <div id="countMuestras">
+            <label>Cantidad de registros: @ViewBag.countMuestras</label>
+        </div>
+    </div>
+</div>
+

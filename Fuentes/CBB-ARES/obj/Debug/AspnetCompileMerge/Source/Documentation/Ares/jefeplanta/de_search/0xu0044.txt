@@ -1,0 +1,18 @@
+DATOS
+ 4,6
+DE
+ 5,4,6,3,2,1
+DEBE
+ 5,3,2
+DEL
+ 6
+DESEA
+ 5
+DESPLEGABLE
+ 5
+DESPLIEGA
+ 6
+DÍA
+ 5
+DÍAS
+ 5

@@ -1,0 +1,58 @@
+﻿@model CBB_ARES.Models.Usuario
+
+@{
+    ViewBag.Title = "Eliminar";
+}
+
+<h2>Eliminar</h2>
+<h4>@Html.DisplayFor(model => model.usuario)</h4>
+
+<div class="col-xs-12" style="height: 20px;"></div>
+
+<div>
+    <hr />
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2 col-sm-2"></div>
+            <div class="col-md-4 col-sm-4">
+                <div class="row">Nombre: @Model.usuario</div>
+                <div class="row">Rol: @Model.rol</div>
+                <div class="row">Téléfono: @Model.telefono</div>
+                <div class="row">Estado: @Html.DisplayFor(model => model.estado)</div>
+            </div>
+            <div class="col-md-4 col-sm-4">
+                <div class="row">E-mail: @Model.email</div>
+                <div class="row">Dirección: @Model.direccion</div>
+                <div class="row">Comuna: @Model.comuna</div>
+                <div class="row">Cuidad: @Model.cuidad</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xs-12" style="height: 20px;"></div>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <div class="btn-group">
+                <input type="submit" value="Eliminar" class="btn btn-default" />
+                @if (User.IsInRole("AdminLab"))
+                {
+                    <a class="btn btn-default" href="/Usuarios/IndexFromLab?idLab=@Model.idLaboratorio">Volver a lista</a>
+                } 
+                @if (User.IsInRole("AdminAres"))
+                {
+                    if (Model.idLaboratorio != null)
+                    {
+                        <a class="btn btn-default" href="/Usuarios/IndexFromLab?idLab=@Model.idLaboratorio">Volver a detalles de laboratorio</a>
+                        <a class="btn btn-default" href="/Usuarios/Index">Volver a lista de usuarios</a>
+                    }
+                }
+
+            </div>
+        </div>
+    }
+</div>

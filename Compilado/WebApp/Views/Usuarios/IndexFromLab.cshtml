@@ -1,0 +1,173 @@
+﻿@model IEnumerable<CBB_ARES.Models.Usuario>
+
+@{
+    ViewBag.Title = "Administrar usuarios";
+}
+
+<div id="alert_placeholder"></div>
+
+@if (User.IsInRole("AdminAres"))
+{
+    <h2>Administrar usuarios</h2>
+} else if (User.IsInRole("AdminLab"))
+{
+    <h2>Mi laboratorio</h2>
+}
+
+
+<div class="col-xs-12" style="height: 20px;"></div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-2 col-sm-2"></div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>Razón social:</b> @ViewBag.razonLab</div>
+            <div class="row"><b>RUT:</b> @ViewBag.rutLab</div>
+            <div class="row"><b>Téléfono:</b> @ViewBag.telefonoLab</div>
+            <div class="row"><b>Contacto:</b> @ViewBag.contactLab</div>
+            <div class="row"><b>Estado:</b> @if (ViewBag.estado)
+            { <span>Activo</span>} else
+            {<span>Inactivo</span>}</div>
+        </div>
+        
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>E-mail:</b> @ViewBag.emailLab</div>
+            <div class="row"><b>Dirección:</b> @ViewBag.direccion</div>
+            <div class="row"><b>Comuna:</b> @ViewBag.comunaLab</div>
+            <div class="row"><b>Cuidad:</b> @ViewBag.cuidadLab</div>
+            <div class="row"><b>Certificado:</b> @if (ViewBag.certificado)
+            { <span>Si</span> }
+            else
+            { <span>No</span> }</div>
+        </div>
+        <div class="col-md-1">
+            @if (!(ViewBag.pathToIcon == null) && !(ViewBag.pathToIcon == ""))
+            {
+                <img class="img-responsive" src="@Url.Content(ViewBag.pathToIcon)" alt="icono" />
+            }
+        </div>
+    </div>
+</div>
+
+<div id="idLab" value="@ViewBag.idLab" style="display:none";></div>
+
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-3">
+            <a href="@Url.Action("CreateFromLab","Usuarios", new { idLab = ViewBag.idLab })">
+                <figure>
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption>Agregar nuevo</figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="col-md-2 col-xs-3">
+            <a id="editUser" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deleteUser" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+
+            <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.usuario)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.email)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.telefono)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.rol)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.estado)
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+            {
+                        <tr>
+                            <td><input name="sel" value="@Html.DisplayFor(modelItem => item.idUser)" type="checkbox" /></td>
+                            <td>
+                                @if (User.IsInRole("AdminAres"))
+                                {
+                                    <a href="/Usuarios/Details/@Html.DisplayFor(modelItem => item.idUser)">
+                                        @Html.DisplayFor(modelItem => item.usuario)
+                                    </a>
+                                }
+                                else
+                                {
+                                    @Html.DisplayFor(modelItem => item.usuario)
+                                }
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.email)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.telefono)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.rol)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.estado)
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/Usuarios/usuariosIndexFromLab.js"></script>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="btn-group">
+    <button class="btn btn-default" onclick="goBack()">Volver atrás</button>
+    @if (ViewBag.certificado)
+    {
+        <a class="btn btn-default" id="btnCertifs" href="@Url.Action("Index","Certificados", new { idLab = ViewBag.idLab })">Administrar certificados</a>
+    }
+    else
+    {
+        <a class="btn btn-default" id="btnCertifs" href="@Url.Action("Create","Certificados", new { idLab = ViewBag.idLab })">Agregar certificados</a>
+    }   
+    @if (User.IsInRole("AdminAres"))
+    {
+        <a class="btn btn-default" href="/Laboratorios/Index">Lista de laboratorios</a>
+    }
+</div>

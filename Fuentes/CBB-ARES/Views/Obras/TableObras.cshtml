@@ -1,0 +1,36 @@
+﻿@model IEnumerable<CBB_ARES.Models.Obra>
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content" style="overflow-x:auto">
+            <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0">
+                <thead>
+                    <tr class="active">
+                        <th></th>
+                        <th>@Html.DisplayNameFor(model => model.codObra)</th>
+                        <th>@Html.DisplayNameFor(model => model.nombreObra)</th>
+                        <th>@Html.DisplayNameFor(model => model.direccionObra)</th>
+                        <th>@Html.DisplayNameFor(model => model.nombreCliente)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td><a class="targetContacts"><input name="sel" value="@Html.DisplayFor(modelItem => item.idObra)" type="checkbox"></a></td>
+                            <td>@Html.DisplayFor(modelItem => item.codObra)</td>
+                            <td>@Html.DisplayFor(modelItem => item.nombreObra)</td>
+                            <td>@Html.DisplayFor(modelItem => item.direccionObra)</td>
+                            <td>@Html.DisplayFor(modelItem => item.nombreCliente)</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="~/Scripts/ObrasyContactos/TableObras.js"></script>

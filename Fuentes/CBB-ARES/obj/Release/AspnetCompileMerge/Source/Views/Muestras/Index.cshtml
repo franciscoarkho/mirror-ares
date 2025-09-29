@@ -1,0 +1,116 @@
+﻿@model IEnumerable<CBB_ARES.Models.ViewModels.MuestraViewModel>
+
+@{
+    ViewBag.Title = "Muestras";
+}
+
+<div id="alert_placeholder"></div>
+
+<div style="display:none" id="numberOfPages" value="@ViewBag.numberOfPage"></div>
+
+<h2>Muestras</h2>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="container">
+    <div class="col-md-4" style="border-color:cadetblue; border-width:2px; ">
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon" style="width:70px;">
+                    Desde:
+                </span>
+                <input id="fromDate" type="date" class="form-control" value="@ViewBag.fechaAntes.ToString("yyyy/MM/dd")" />
+        <!--        <span class="input-group-addon">
+                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                </span>-->
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon" style="width:70px;">
+                    Hasta:
+                </span>
+                <input id="toDate" type="date" class="form-control" value="@DateTime.Now.ToString("yyyy/MM/dd")" />
+   <!--             <span class="input-group-addon">
+                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                </span>-->
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon">
+                    <a id="searchDate">
+                        <i class="fa fa-search"></i>
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4" style="border-color:cadetblue; border-width:2px; ">
+        <div class="row">
+           <div class="input-group input-group-unstyled">
+               <span class="input-group-addon" style="width:70px;">
+                   &nbsp;
+               </span>
+                <input type="number" id="numSearchObra" class="form-control text-box single-line" placeholder="# Obra" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon">
+                    <a id="searchObra">
+                        <i class="fa fa-search"></i>
+                    </a>
+                </span>
+            </div>
+        </div>
+
+    </div>
+    <div class="col-md-4"style="border-color:cadetblue; border-width:2px; ">
+        <div class="row">
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon" style="width:70px;">
+                    &nbsp;
+                </span>
+                <input type="number" id="numSearchMuestra" class="form-control text-box single-line" placeholder="# Muestra" />
+            </div>
+        </div>
+        <div class="row">   
+            <div class="input-group input-group-unstyled">
+                <span class="input-group-addon">
+                    <a id="searchMuestra">
+                        <i class="fa fa-search"></i>
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+
+    <div class="col-md-12 col-sm-12">
+            <a href="/IngresoMuestra/Index" style="text-align:center;">
+                <figure class="figure">
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption class="figure-caption">Agregar muestra</figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+<br />
+
+<div id="page">
+    @Html.Partial("TableMuestra", Model)
+</div>
+
+<br />
+
+<div id="paginationBtns" style="float:right;" class="btn-group"></div>
+
+<br />
+
+<script src="~/Scripts/Shared/pagination.js"></script>
+<script src="~/Scripts/Muestras/muestrasIndex.js"></script>
+<script src="~/Scripts/Calendario/calendario.js"></script>
+<div class="modal-loading"></div>

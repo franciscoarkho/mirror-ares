@@ -1,0 +1,123 @@
+﻿@model IEnumerable<CBB_ARES.Models.Laboratorio>
+
+
+@{
+    ViewBag.Title = "Administrar laboratorios";
+}
+
+<div id="alert_placeholder"></div>
+
+<h2>Administrar Laboratorios</h2>
+
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-2">
+            <a href="@Url.Action("Create","Laboratorios")">
+                <figure>
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption>Agregar nuevo</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="editLab" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deleteLab" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="genXLS" href="~/Content/tmp_excels/laboratorios.xlsx">
+                <figure>
+                    <i class="fa fa-file-excel-o fa-2x" aria-hidden="true"></i>
+                    <figcaption>Exportar</figcaption>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+            <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.razonSocial)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.direccion)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.telefono)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.contacto)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.email)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.estado)
+                        </th>
+						<th>
+							Ingreso muestras rezagadas
+						</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+            {
+                        <tr>
+                            <td><input name="sel" value="@Html.DisplayFor(modelItem => item.idLaboratorio)" type="checkbox" /></td>
+                            <td>
+                                <a href="/Usuarios/IndexFromLab?idLab=@Html.DisplayFor(modelItem => item.idLaboratorio)">
+                                    @Html.DisplayFor(modelItem => item.razonSocial)
+                                </a>
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.direccion)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.telefono)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.contacto)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.email)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.estado)
+                            </td>
+							<td>
+								<a href="IngresoMuestra/index?idLab=@Html.DisplayFor(modelItem => item.idLaboratorio)" >
+									Rezagadas
+								</a>
+							</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<div class="modal-loading"></div>
+
+<script src="~/Scripts/Laboratorios/laboratoriosIndex.js"></script>

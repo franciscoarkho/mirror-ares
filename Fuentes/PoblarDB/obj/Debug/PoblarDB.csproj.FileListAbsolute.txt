@@ -1,0 +1,106 @@
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\ApplicationInsights.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\csc.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\System.Collections.Immutable.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\System.Reflection.Metadata.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\vbc.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\VBCSCompiler.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\roslyn\VBCSCompiler.exe.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\log4net.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\PoblarDB.exe.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\PoblarDB.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\PoblarDB.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\PoblarDB.exe.CodeAnalysisLog.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\PoblarDB.exe.lastcodeanalysissucceeded
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\CBB-ARES.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EntityFramework.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EntityFramework.SqlServer.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\log4net.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Microsoft.Owin.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.Optimization.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.Mvc.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Owin.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EPPlus.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.WebPages.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Microsoft.Owin.Security.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\WebGrease.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Microsoft.Web.Infrastructure.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.Razor.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.WebPages.Razor.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\System.Web.WebPages.Deployment.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Newtonsoft.Json.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\Antlr3.Runtime.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\CBB-ARES.pdb
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\CBB-ARES.dll.config
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EntityFramework.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EntityFramework.SqlServer.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\log4net.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\EPPlus.xml
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\es\EntityFramework.resources.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\bin\Debug\es\EntityFramework.SqlServer.resources.dll
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\obj\Debug\PoblarDB.csprojResolveAssemblyReference.cache
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\obj\Debug\PoblarDB.exe
+E:\Workspace\Velromu\CBB - ARES\ARES-web\PoblarDB\obj\Debug\PoblarDB.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\obj\Debug\PoblarDB.csprojAssemblyReference.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\obj\Debug\PoblarDB.csproj.CoreCompileInputs.cache
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\obj\Debug\PoblarDB.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\obj\Debug\PoblarDB.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\csc.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\System.Collections.Immutable.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\System.Reflection.Metadata.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\vbc.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\VBCSCompiler.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\roslyn\VBCSCompiler.exe.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\ApplicationInsights.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\log4net.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\PoblarDB.exe.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\PoblarDB.exe
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\PoblarDB.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\CBB-ARES.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EntityFramework.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\log4net.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Microsoft.Owin.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.Optimization.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.Mvc.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Owin.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Microsoft.Owin.Security.Cookies.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EPPlus.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.WebPages.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Microsoft.Owin.Security.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\WebGrease.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Microsoft.Web.Infrastructure.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.Razor.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.WebPages.Razor.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\System.Web.WebPages.Deployment.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Newtonsoft.Json.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\Antlr3.Runtime.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\cbb-ares.DistribQuerys.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\CBB-ARES.pdb
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\CBB-ARES.dll.config
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EntityFramework.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\log4net.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\EPPlus.xml
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\es\EntityFramework.resources.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\bin\Debug\es\EntityFramework.SqlServer.resources.dll
+C:\Users\C-332\Desktop\ARES FUENTE FINAL\Ares Fuente Nueva\PoblarDB\obj\Debug\PoblarDB.csproj.CopyComplete

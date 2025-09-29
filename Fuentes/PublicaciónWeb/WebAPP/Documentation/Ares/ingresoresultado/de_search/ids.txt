@@ -1,0 +1,27 @@
+1
+ Página principal
+ index.html
+2
+ 1. Iniciar Sesion
+ iniciar_sesion.html
+3
+ 2. Recuperar Clave
+ recuperar_clave.html
+4
+ 3. Ingreso Menu
+ ingreso_menu.html
+5
+ 3.1. Menu Ingreso Resultados
+ menu_ingreso_resultados.html
+6
+ 3.1.1. Ingreso Formulario
+ ingreso_formulario.html
+7
+ 3.1.2. Ingreso Excel
+ ingreso_excel.html
+8
+ 3.1.2.1. Ingreso Excel caso Actualización modo de ejempplo
+ ingreso_excel_caso_actualizacion_modo_de_ejempplo.html
+9
+ 3.1.2.2. Ingreso Excel caso fallo modo de ejempplo
+ ingreso_excel_caso_fallo_modo_de_ejempplo.html

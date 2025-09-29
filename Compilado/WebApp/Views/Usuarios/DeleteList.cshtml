@@ -1,0 +1,81 @@
+﻿@model IEnumerable<CBB_ARES.Models.Usuario>
+
+@{
+    ViewBag.Title = "Eliminar una lista de usuarios";
+}
+
+<h2>Eliminar usuarios</h2>
+
+<h3>¿Esta seguro que quiere eliminar esos usuarios?</h3>
+<div>
+    <hr />
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content">
+                <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                    <thead>
+                        <tr class="active">
+                            <th>
+                                @Html.DisplayNameFor(model => model.usuario)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.email)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.telefono)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.rol)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.estado)
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+            {
+                            <tr>
+                                <td>
+                                    @if (User.IsInRole("AdminAres"))
+                                    {
+                                        <a href="/Usuarios/Details/@Html.DisplayFor(modelItem => item.idUser)">
+                                            @Html.DisplayFor(modelItem => item.usuario)
+                                        </a>
+                                    }
+                                    else
+                                    {
+                                        @Html.DisplayFor(modelItem => item.usuario)
+                                    }
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.email)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.telefono)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.rol)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.estado)
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="btn-group form-actions no-color">
+            <input type="submit" name="DeleteList" value="Eliminar" class="btn btn-default" /> 
+            <a class="btn btn-default" href="/Usuarios/IndexFromLab?idLab=@ViewBag.idLab">Volver a lista</a>
+            @*<button class="btn btn-default" onclick="goBack()">Volver a lista</button>*@
+        </div>
+    }
+</div>

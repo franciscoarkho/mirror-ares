@@ -1,0 +1,77 @@
+﻿@model CBB_ARES.Models.Usuario
+
+@{
+    ViewBag.Title = "Recuperar";
+}
+
+<h2>Recuperar clave</h2>
+
+
+@using (Html.BeginForm())
+{
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        <div class="form-group">
+            @Html.LabelFor(model => model.usuario, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.usuario, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.usuario, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(model => model.email, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.email, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.email, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <button data-toggle="modal" href="#myModal" id="send" type="submit" class="btn btn-success">
+                    <span class="glyphicon glyphicon-send"></span> Recuperar
+                </button>
+            </div>
+        </div>
+        <div id="myModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true" style="display:none;">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body">
+                    Si los datos indicados corresponden a un usuario registrado, recibir&aacute; un correo.
+                </div>
+                <div class="modal-footer">
+                    <div>
+                        <a class="btn btn-default" href="@Url.Action("Iniciar","Session")">Cerrar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div> 
+}
+
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+
+    <script>
+        $(document).ready(function () {
+            $("#send").on("click", function () {
+                var model = {
+                    usuario: $('#usuario').val(),
+                    email: $('#email').val()
+                };
+                var form = $('form');
+                $.ajax({
+                    async: true,
+                    url: '/Session/Recuperar',
+                    data: JSON.stringify(model),
+                    method: 'post',
+                    contentType: "application/json",
+                });
+            });
+        });
+    </script>
+}

@@ -1,0 +1,22 @@
+LA
+ 6,9,8,7,4,3
+LABORATORIO
+ 5
+LAS
+ 9,8,7,6,5
+LE
+ 6
+LIBRO
+ 7,9,8
+LINEA
+ 9
+LISTA
+ 6
+LO
+ 9,6
+LOS
+ 8,7,9,6,4
+LUEGO
+ 6,4,3,2
+LÍNEA
+ 9

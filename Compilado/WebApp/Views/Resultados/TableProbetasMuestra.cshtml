@@ -1,0 +1,140 @@
+﻿@model CBB_ARES.Models.ViewModels.FormResultadosViewModel
+
+
+<div id="alert_placeholder_contacts"></div>
+
+<h2>Resultados obtenidos por la muestra #@ViewBag.codMuestra:</h2>
+
+
+<br />
+
+<div style="display:none;" id="dateMuestra" value="@ViewBag.dateMuestra"></div>
+
+@using (Html.BeginForm("SaveDataFromForm", "Resultados", FormMethod.Post, new { formView = Model, enctype = "multipart/form-data" }))
+{
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content" style="overflow-x:auto">
+                <div class="panel panel-default">
+
+                    <table id="tableObra" class="table table-hover table-bordered" cellspacing="0">
+                        <thead>
+                            <tr class="active">
+                                <td>Num. Probeta</td>
+                                <td>Res.Resistencia</td>
+                                <td>Res.Densidad</td>
+                                <td>Fecha Ensayo</td>
+                                <td>Edad Rotura</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @for (int i = 0; i < Model.probetas.Count(); i++)
+                            {
+                                @Html.HiddenFor(model => model.probetas[i].idProbeta)
+                                <tr>
+                                    <td>@Model.probetas[i].numeroProbeta</td>
+                                    <td>
+                                        @Html.EditorFor(model => model.probetas[i].resistencia, new { htmlAttributes = new { @class = "form-control int" } })
+                                    @Html.ValidationMessageFor(model => model.probetas[i].resistencia, "", new { @class = "text-danger" })
+                                </td>
+                                <td>
+                                    @Html.EditorFor(model => model.probetas[i].densidad, new { htmlAttributes = new { @class = "form-control int" } })
+                                @Html.ValidationMessageFor(model => model.probetas[i].densidad, "", new { @class = "text-danger" })
+                            </td>
+                            <td>
+                                @Html.EditorFor(model => model.probetas[i].fechaEnsayo, new { htmlAttributes = new { @class = "form-control datepicker fecha" } })
+                                @Html.ValidationMessageFor(model => model.probetas[i].fechaEnsayo, "", new { @class = "text-danger", @placeholder = "test" })
+                            </td>
+                            <td>@Html.DisplayFor(model => model.probetas[i].edadEnsayo, new { htmlAttributes = new { @name = "edad" } })</td>
+                        </tr>
+                        @Html.HiddenFor(model => model.probetas[i].edadEnsayo)
+                    }
+
+                        </tbody>
+                    </table>
+                    <a id="foco" href="#"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="col-md-10">
+            <div class="row">
+                <div class="form-group">
+                    <label class="control-label col-md-3" for="numeroCertifMuestra">Numero de certificado</label>
+                    <input class="form-control text-box single-line" id="numeroCertifMuestra" name="numeroCertifMuestra" type="text" value="@ViewBag.numCertif" />
+                    <span class="field-validation-valid text-danger" data-valmsg-for="numeroCertifMuestra" data-valmsg-replace="true"></span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label class="control-label col-md-2" for="activateFile">Subir certificado</label>
+                    <div class="col-md-9">
+                        <div class="checkbox">
+                            @if (ViewBag.certifUploaded)
+                            {
+                                <input class="check-box" data-val="true" id="activateFile" name="activateFile" value="true" type="checkbox" checked="checked" />
+                            }
+                            else
+                            {
+                                <input class="check-box" data-val="true" id="activateFile" name="activateFile" value="true" type="checkbox" />
+                            }
+
+                            <span class="field-validation-valid text-danger" data-valmsg-for="activateFile" data-valmsg-replace="true"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row noFile">
+                <div class="form-group">
+                    <label class="control-label col-md-3" for="numeroCertifMuestra">Link del certificado</label>
+                    <input class="form-control text-box single-line" checked:"checked" id="linkCertif" name="linkCertif" type="text" value="@ViewBag.linkCertif" />
+
+                    <span class="field-validation-valid text-danger" data-valmsg-for="linkCertif" data-valmsg-replace="true"></span>
+                </div>
+            </div>
+            <div class="row certifFile">
+                <div class="form-group">
+                    <label class="control-label col-md-3" for="numeroCertifMuestra">Archivo del certifcado</label>
+                    <input class="single-line" id="certifFile" name="certifFile" type="file" value="" />
+                    <span class="field-validation-valid text-danger" data-valmsg-for="certifFile" data-valmsg-replace="true"></span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <input type="submit" value="Guardar" class="btn btn-default" />
+
+}
+
+
+<script>
+    var extensionInputFile = "";
+    var idInputFile = "";
+    var maxInputFile = 0;
+    var nameInputFile = "";
+    var inputFile = "";
+    $('input[type=file]').change(function () {
+        inputFile = $(this)[0];
+        if (inputFile.files && inputFile.files[0]) {
+            nameInputFile = inputFile.files[0].name;
+            extensionInputFile = nameInputFile.substr((nameInputFile.lastIndexOf('.') + 1));
+            if (extensionInputFile == 'pdf') {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxCertificado"] * 1024;
+            } else {
+                maxInputFile = @System.Configuration.ConfigurationManager.AppSettings["MaxFoto"] * 1024;
+            }
+            if ($(this).get(0).files[0].size > maxInputFile) {
+                idInputFile = $(this).attr('id')
+                $('span[data-valmsg-for="' + idInputFile + '"]').html('El archivo debe tener un tamaño menor a ' + (maxInputFile / 1048576) + ' MB');
+                $(this).val(null);
+            }
+        }
+    });
+</script>
+<script src="~/Scripts/IngresoResultados/TableProbetasMuestra.js"></script>

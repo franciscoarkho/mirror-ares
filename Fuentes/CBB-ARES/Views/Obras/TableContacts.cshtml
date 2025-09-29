@@ -1,0 +1,128 @@
+﻿@model IEnumerable<CBB_ARES.Models.ContactoObra>
+
+
+
+<div id="alert_placeholder_contacts"></div>
+
+<h4>Contactos para la obra #@ViewBag.codObra</h4>
+
+<br />
+
+<div class="col-xs-12" style="height:10px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-3">
+            @if (ViewBag.idObra == 0)
+            {
+                <a href="/Obras/CreateUserWithoutObra?codObra=@ViewBag.codObra">
+                    <figure>
+                        <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                        <figcaption>Agregar nuevo</figcaption>
+                    </figure>
+                </a>
+            }
+            else
+            {
+                <a href="/ContactoObras/Create?idObra=@ViewBag.idObra">
+                    <figure>
+                        <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                        <figcaption>Agregar nuevo</figcaption>
+                    </figure>
+                </a>
+            }
+            
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="editcont" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deletecont" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+            <table id="tableObra" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.nombre)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.email)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.telefono)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.cargo)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.estado)
+                        </th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.Count() == 0)
+                    {
+                        <tr class="text-center">
+                            <td colspan="6"><b>No hay contactos asociados a esa obra.</b></td>
+                        </tr>
+                    }
+
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+
+                            <td><input name="selCont" value="@Html.DisplayFor(modelItem => item.idContactoObra)" type="checkbox" /></td>
+
+                            <td>
+                                @Html.DisplayFor(modelItem => item.nombre)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.email)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.telefono)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.cargo)
+                            </td>
+
+                            @if (item.estado == true)
+                            {
+                                <td>Activo</td>
+                            }
+                            else
+                            {
+                                <td>Inactivo</td>
+                            }
+                        </tr>
+                    }
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/ObrasyContactos/TableContacts.js"></script>

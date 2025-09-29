@@ -1,0 +1,6 @@
+HACER
+ 5,6,3,2
+HASTA
+ 6,5
+HORMIGÓN
+ 5

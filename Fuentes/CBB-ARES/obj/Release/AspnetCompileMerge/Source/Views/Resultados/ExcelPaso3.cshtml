@@ -1,0 +1,42 @@
+﻿
+@{
+    ViewBag.Title = "Paso 3";
+}
+
+<h2>Paso 3</h2>
+
+
+<div class="container">
+    @using (Html.BeginForm("ExcelPaso3", "Resultados", FormMethod.Post, new { enctype = "multipart/form-data" }))
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="row stylish-panel text-center">
+            <div class="col-md-4 col-md-offset-4">
+                <figure>
+                    <input type="file" name="resultados" id="resultados" />
+                    <span class="field-validation-valid text-danger" data-valmsg-for="resultados" data-valmsg-replace="true"></span>
+                    <figcaption>Cargue el archivo excel con los datos completados</figcaption>
+                </figure>
+            </div>
+        </div>
+        <br /><br /><br />
+        <div class="row">
+            <div class="text-center">
+                <button class="btn btn-default" id="subirArchivo" type="submit" href="#">Subir archivo - Paso 4</button>
+            </div>
+        </div>
+    }
+</div>
+
+
+<script src="~/Scripts/IngresoResultados/ExcelPaso3.js"></script>
+
+<div class="modal-loading"></div>
+
+<script>
+    $body = $("body");
+    $('#subirArchivo').on('click', function () {
+        $body.addClass("loading");
+    });
+</script>

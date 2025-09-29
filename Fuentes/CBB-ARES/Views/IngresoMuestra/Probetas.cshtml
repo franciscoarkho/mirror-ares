@@ -1,0 +1,249 @@
+﻿@model CBB_ARES.Models.ViewModels.IngresoMuestraViewModel
+
+@{
+    ViewBag.Title = "Probetas";
+    Layout = null;
+}
+
+@*<link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" type="text/css" rel="stylesheet" />*@
+
+<style type="text/css">
+    .gris{opacity: 0.5;}
+</style>
+
+@using (Html.BeginForm("Probetas", "IngresoMuestra", FormMethod.Post, new { enctype = "application/x-www-form-urlencoded" }))
+{
+    <div class="form-horizontal">
+
+        <div class="tabla-probetas">
+            <div class="col-md-12">
+                <div>
+                    <label class="col-md-4 col-md-offset-2 col-xs-7" style="text-align:center">
+                        # Probeta
+                    </label>
+                    <label class="col-md-4 col-xs-4">
+                        Edad Ensayo
+                    </label>
+                </div>
+            </div>
+            <table id="tabla" class="table-bordered" width="100%">
+                <tbody class="col-md-12" style="overflow: scroll; height:200px;">
+                    <tr id="fila1" style="width:5%">
+                        <td class="col-md-2">
+                        <input type="checkbox" id="ID_1">
+                        </td>
+                        <td style="width:39%">
+                        <input required type="text" id="prob1" name="muestra.probeta[0].numeroProbeta" value="1" class="form-control text-box single-line"></td>
+                        <td style="width:39%">
+                        <select id="edad1" name="muestra.probeta[0].edadEnsayo" onclick="agregar(this.id )" class="form-control" style="width:100%;height: 100%">
+                            <option value="1">R1</option>
+                            <option value="2">R2</option>
+                            <option value="3">R3_1</option>
+                            <option value="3">R3_2</option>
+                            <option value="4">R4</option>
+                            <option value="5">R5</option>
+                            <option value="7">R7</option>
+                            <option value="14">R14</option>
+                            <option value="19">R19</option>
+                            <option value="21">R21</option>
+                            <option value="28">R28_1</option>
+                            <option value="28">R28_2</option>
+                            <option value="28">R28_3</option>
+                            <option value="28">R28_4</option>
+                            <option value="28">R28_5</option>
+                            <option value="28">R28_6</option>
+                            <option value="56">R56</option>
+                            <option value="60">R60</option>
+                            <option value="90">R90</option>
+                        </select></td>
+                        <td style="width:5%">
+                        <input type="button" value="Ok" id="1" onclick="myid(this.id)">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="botones" style="text-align:center">
+            <div class="col-md-4 col-xs-4 col-lg-4 ">
+                <a id="btn_new">
+                    <figure>
+                        <i class="fa fa-plus fa-1x" aria-hidden="true"></i>
+                        <figcaption>Agregar nuevo</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-lg-4 ">
+                <a id="edit">
+                    <figure>
+                        <i class="fa fa-pencil fa-1x" aria-hidden="true"></i>
+                        <figcaption>Modificar</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-lg-4 ">
+                <a id="delete">
+                    <figure>
+                        <i class="fa fa-times fa-1x" aria-hidden="true"></i>
+                        <figcaption>Eliminar</figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    </div>
+
+}
+
+
+<script src="~/Scripts/jquery-3.2.1.min.js"></script>
+<script src="~/Scripts/jquery.validate.min.js"></script>
+
+   <script type="text/javascript">
+       //TODO Arnaud: put this js code in script section
+       var con = 1;
+       var conIndex = 1;
+       $(document).ready(function () {
+          
+
+           $("#btn_new").click(function () {
+               agregar('trwc0');
+           });
+
+           $("#edit").click(function () {
+
+               $('input[type=checkbox]').each(function () {
+                   var $this = $(this);
+                   if ($this.is(":checked")) {
+                       //alert($this.attr("id"));
+                       Editmyid($this.attr("id"));
+                   }
+
+               });
+           });
+           $("#delete").click(function () {
+
+               $('input[type=checkbox]').each(function () {
+                   var $this = $(this);
+                   if ($this.is(":checked")) {
+                       //alert($this.attr("id"));
+                       deletemyid($this.attr("id"));
+                   }
+               }),
+               reordenar();
+           });
+
+       });
+       function reordenar() {
+           var num = 0;
+           $('#tabla tbody tr').each(function () {
+               $(this).find('td input').eq(1).attr('name', 'muestra.probeta[' + (num) + ']' + '.numeroProbeta'),
+               $(this).find('td input').eq(2).attr('name', 'muestra.probeta[' + (num) + ']' + '.edadEnsayo'),
+               num++;
+           })
+           conIndex = num;
+       }
+
+       function deletemyid(myID) {
+
+           var i = myID.substr(3)
+           $("#fila" + i).remove();
+       }
+       function Editmyid(miID) {
+
+           var i = miID.substr(3)
+           //alert(i);
+
+           $('#' + i).attr('readonly', false);
+           $('#prob' + i).attr('readonly', false);
+           $('#edad' + i).attr('readonly', false);
+           $('#prob' + i).removeClass('gris');
+           $('#edad' + i).removeClass('gris');
+           document.getElementById(miID).checked = false;
+           $("#" + i).show(50);     
+       }
+
+       function myid(miID) {
+
+           $('#'+ miID).attr('readonly', true);
+           $('#prob' + miID).attr('readonly', true);
+           $('#edad' + miID).attr('readonly', true);
+           $('#prob' + miID).addClass('gris');
+           $('#edad' + miID).addClass('gris');
+           $("#" + miID).hide(50);    
+
+       }
+
+       function agregar(miID) {
+           
+           var e = miID.substr(4)
+           if ((e == 0 || e == con) && conIndex < 30) {
+               con++;
+               conIndex++;
+               if (conIndex == 4) {
+                   console.log("fdfjh")
+               }
+
+               $("#tabla")
+                   .append
+                   (
+                       $('<tr>').attr('id', 'fila' + con).attr('style', 'width:5%')
+                       .append
+                       (
+                           $('<td>').attr('class', 'col-md-2')
+                           .append
+                           (
+
+                             $('<input>').attr('type', 'checkbox').attr('id', 'ID_' + con)
+                           )
+                       )
+                       .append
+                       (
+                           $('<td>').attr('style', 'width:39%')
+                           .append
+                           (
+                             $('<input>').attr('type', 'text').attr('id', 'prob' + con).
+                             attr('name', 'muestra.probeta[' + (conIndex - 1) + ']' + '.numeroProbeta').
+                             attr('value', con).attr('required', 'required').addClass('form-control text-box single-line')
+                           )
+                       )
+                       .append
+                       (
+                           $('<td>').attr('style', 'width:39%')
+                           .append('<select class="form-control" style="width:100%;height: 100%" id ="edad' + con + '" name ="muestra.probeta[' + (conIndex - 1) + ']' +
+                           '.edadEnsayo">' +
+                           '<option value="1" selected="selected">R1</option>' +
+                           '<option value="2">R2</option>' +
+                           '<option value="3">R3_1</option>' +
+                           '<option value="3">R3_2</option>' +
+                           '<option value="4">R4</option>' +
+                           '<option value="5">R5</option>' +
+                           '<option value="7">R7</option>' +
+                           '<option value="14">R14</option>' +
+                           '<option value="19">R19</option>' +
+                           '<option value="21">R21</option>' +
+                           '<option value="28">R28_1</option>' +
+                           '<option value="28">R28_2</option>' +
+                           '<option value="28">R28_3</option>' +
+                           '<option value="28">R28_4</option>' +
+                           '<option value="28">R28_5</option>' +
+                           '<option value="28">R28_6</option>' +
+                           '<option value="56">R56</option>' +
+                           '<option value="60">R60</option>' +
+                           '<option value="90">R90</option>' +
+                           '</select>')
+                       )
+                       .append
+                       (
+                           $('<td>').attr('style', 'width:5%')
+                           .append
+                           (
+                             $('<input>').attr('type', 'button').attr('value', 'Ok').attr('id', con).attr('onclick', 'myid(this.id)')
+                           )
+                       )
+
+                   );
+           }
+       };
+
+       </script>
+

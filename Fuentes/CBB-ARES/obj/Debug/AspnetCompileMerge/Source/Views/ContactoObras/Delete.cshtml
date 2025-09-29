@@ -1,0 +1,73 @@
+﻿@model CBB_ARES.Models.ContactoObra
+
+@{
+    ViewBag.Title = "Eliminar";
+}
+
+<h2>Eliminar</h2>
+
+<div>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.obra.nombreObra)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.obra.nombreObra)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.nombre)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombre)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.email)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.email)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.telefono)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.telefono)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.cargo)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.cargo)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.estado)
+        </dt>
+
+        <dd>
+            @if (Model.estado)
+            { <span>Activo</span>}
+            else { <span>Inactivo</span> }
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color btn-group">
+            <a class="btn btn-default" href="/Obras/Index">Volver a lista de obras</a>
+            <a class="btn btn-default" href="/ContactoObras/Index?idObra=@Model.idObra">Volver a lista de contactos</a>
+            <input type="submit" value="Eliminar" class="btn btn-default" />
+        </div>
+    }
+</div>

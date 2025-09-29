@@ -1,0 +1,45 @@
+﻿
+@{
+    ViewBag.Title = "Ingreso resultados";
+}
+
+<h2>Ingresar resultados</h2>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-4 col-md-offset-2">
+            <a id="formLoading" href="@Url.Action("FormPaso1","Resultados")">
+                <figure>
+                    <i class="fa fa-table fa-5x" aria-hidden="true"></i>
+                    <figcaption>Por formulario</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-4 col-xs-3">
+            
+            <a id="excelLoading" href="@Url.Action("ExcelPaso1","Resultados")">
+                <figure>
+                    <i class="fa fa-file-excel-o fa-5x" aria-hidden="true"></i>
+                    <figcaption>Por excel</figcaption>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>
+
+<br /><br /><br />
+
+<div class="modal-loading"></div>
+<script>
+    $body = $("body");
+    $('#excelLoading').on('click', function () {
+        $body.addClass("loading");
+    });
+    $('#formLoading').on('click', function () {
+        $body.addClass("loading");
+    });
+</script>

@@ -1,0 +1,6 @@
+BOTÓN
+ 6,3,2
+BUSCAR
+ 6
+BÚSQUEDA
+ 6

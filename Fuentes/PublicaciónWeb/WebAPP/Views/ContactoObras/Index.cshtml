@@ -1,0 +1,140 @@
+﻿@model IEnumerable<CBB_ARES.Models.ContactoObra>
+
+@{
+    ViewBag.Title = "Contactos de obra";
+    
+}
+
+<div id="alert_placeholder"></div>
+<div>
+    <h2>Contactos para obra #@ViewBag.codObra</h2>
+</div>
+<br />
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-3 col-sm-3"></div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>Obra:</b> @ViewBag.nombreObra</div>
+            <div class="row"><b>Dirección:</b> @ViewBag.dirreccion</div>
+            <div class="row"><b>Cuidad:</b> @ViewBag.cuidad</div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>Codigo:</b> @ViewBag.codObra</div>
+            <div class="row"><b>Comuna:</b> @ViewBag.comuna</div>
+            <div class="row"><b>Cliente:</b> @ViewBag.nombreCliente</div>
+        </div>
+        <div class="col-md-1">
+        </div>
+    </div>
+</div>
+<br /><br /><br />
+
+<div id="idLab" value="@ViewBag.idObra" style="display:none" ;></div>
+
+
+<div class="col-xs-12" style="height:10px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-3">
+            <a href="/ContactoObras/Create?idObra=@ViewBag.idObra">
+                <figure>
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption>Agregar nuevo</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="editcont" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deletecont" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+            <table id="tableObra" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.nombre)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.email)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.telefono)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.cargo)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.estado)
+                        </th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+
+                            <td><input name="sel" value="@Html.DisplayFor(modelItem => item.idContactoObra)" type="checkbox" /></td>
+
+                            <td>
+                                @Html.DisplayFor(modelItem => item.nombre)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.email)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.telefono)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.cargo)
+                            </td>
+
+                            @if (item.estado == true)
+                            {
+                                <td>Activo</td>
+                            }else{
+                                <td>Inactivo</td>
+                            }
+                        </tr>
+                    }
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="btn-group">
+    <button class="btn btn-default" onclick="goBack()">Atrás</button>
+    @if (User.IsInRole("AdminAres"))
+    {
+        <a class="btn btn-default" href="/Obras/Index">Lista de obras</a>
+    }
+</div>
+
+
+
+<script src="~/Scripts/ObrasyContactos/contactoObraIndex.js"></script>

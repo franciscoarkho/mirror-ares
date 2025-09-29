@@ -1,0 +1,151 @@
+﻿@model int?
+@{
+    ViewBag.Title = "Bienvenido";
+}
+
+<br /><br /><br />
+<div class="container text-center">
+    @if (User.IsInRole("AdminAres"))
+    {
+        <div class="row">
+            <div class="col-md-2 col-md-offset-2 col-sm-2 col-sm-offset-2">
+                <a href="@Url.Action("GenerarReporte","Reportes")">
+                    <figure class="figure">
+                        <i class="fa fa-bar-chart fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Analisis de resultados</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-2 col-sm-2">
+                <a href="@Url.Action("Index","Laboratorios")">
+                    <figure class="figure">
+                        <i class="fa fa-flask fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Administrar Laboratorios</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-2 col-sm-2">
+                <a href="@Url.Action("Index","Obras")">
+                    <figure class="figure">
+                        <i class="fa fa-building-o fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Administrar Obras</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-2 col-sm-2">
+                <a href="@Url.Action("Index","Usuarios")">
+                    <figure class="figure">
+                        <i class="fa fa-users fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Administrar usuarios</figcaption>
+                    </figure>
+                </a>
+            </div>            
+        </div>
+    }
+
+    @if (User.IsInRole("JefePlanta") || User.IsInRole("ConsultaReporte"))
+    {
+        <div class="row">
+            <div class="col-md-4 col-md-offset-4 col-sm-4 col-sm-offset-4">
+                <a href="@Url.Action("GenerarReporte","Reportes")">
+                    <figure class="figure">
+                        <i class="fa fa-bar-chart fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Analisis de resultados</figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    }
+
+
+    @if (User.IsInRole("AdminLab"))
+    {
+        <div class="row">
+            <div class="col-md-3 col-md-offset-1 col-sm-offset-1 col-sm-3">
+                <a href="@Url.Action("IndexFromLab", "Usuarios", new { idLab = Model })">
+
+                    <figure class="figure">
+                        <i class="fa fa-flask fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Administrar mi laboratorio</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-3 col-sm-3">
+                <a href="@Url.Action("Index","Muestras")">
+                    <figure class="figure">
+                        <i class="fa fa-bitbucket fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Muestras</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-3 col-sm-3">
+                <a href="@Url.Action("Index","Resultados")">
+                    <figure class="figure">
+                        <i class="fa fa-file-o fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Ingreso de Resultados</figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    }
+
+    @if (User.IsInRole("TomMuestra"))
+    {
+        <div class="col-md-4 col-md-offset-4 col-sm-4 col-sm-offset-4">
+            <a href="@Url.Action("Index","Muestras")">
+                <figure class="figure">
+                    <i class="fa fa-bitbucket fa-5x" aria-hidden="true"></i>
+                    <figcaption class="figure-caption">Muestras</figcaption>
+                </figure>
+            </a>
+        </div>
+    }
+
+    @if (User.IsInRole("IngresoResultados"))
+    {
+        <div class="col-md-4 col-md-offset-4 col-sm-4 col-sm-offset-4">
+            <a href="@Url.Action("Index","Resultados")">
+                <figure class="figure">
+                    <i class="fa fa-file-o fa-5x" aria-hidden="true"></i>
+                    <figcaption class="figure-caption">Ingreso de Resultados</figcaption>
+                </figure>
+            </a>
+        </div>
+    }
+    @if (User.IsInRole("UsuarioNuevo"))
+    {
+        <div class="row">
+            <div class="col-md-3 col-md-offset-3 col-sm-3 col-sm-offset-3">
+                <a href="@Url.Action("GenerarReporte","Reportes")">
+                    <figure class="figure">
+                        <i class="fa fa-bar-chart fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Analisis de resultados</figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-md-3 col-sm-3">
+                <a href="@Url.Action("Index","Obras")">
+                    <figure class="figure">
+                        <i class="fa fa-building-o fa-5x" aria-hidden="true"></i>
+                        <figcaption class="figure-caption">Administrar Obras</figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    }
+
+
+</div>
+
+<br /><br /><br />
+
+<div class="modal-loading"></div>
+
+<script>
+    $body = $("body");
+    $('a:not(#doc):not(#rolUser):not(#name):not(#title1):not(#title2)').on('click', function () {
+        $body.addClass("loading");
+    });
+
+
+</script>

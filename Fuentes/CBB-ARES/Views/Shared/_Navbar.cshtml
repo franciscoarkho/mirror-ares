@@ -1,0 +1,62 @@
+﻿@model Dictionary<string, string>
+<style>
+    @@media screen and (max-width:767px)
+   {
+    #iconoImg {
+        padding-left:15px;
+
+    }
+    a {
+        height:40px;
+        font-size:12px;
+    }
+    }
+
+</style>
+<div class="navbar navbar-inverse navbar-fixed-top" style="background-color:#12264a">
+    <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a href="/home/index" style="padding:0;"><img class="img-responsive navbar-brand " alt="logoCBB" style="height:75px;" src="~/Content/imagen.png" /></a>
+                <a id="title1" style="padding-top:6px; padding-right:0px;" class="navbar-brand hidden-xs">
+                    <h3>ARES</h3>
+                </a>
+                @*<aside class="col-md-3 hidden-xs hidden-sm">
+                    <a id="title2" style="height:105px; padding-top:30px;" class="navbar-brand">Análisis y resultados</a>
+                </aside>*@
+            </div>
+         @if (User.Identity.IsAuthenticated) {
+        <div class="navbar-collapse collapse">
+            
+            <ul class="nav navbar-nav navbar-right" >
+
+                @if (User.Identity.IsAuthenticated)
+                {
+                    
+
+                    if (Model["pathIcon"] != "" && Model["pathIcon"] != null)
+                    {
+                        <li><img style="padding-top:13px; max-height:75px;" alt="" id="iconoImg" class="img-responsive" width="50" src="@Model["pathIcon"]" /></li>
+                    }
+
+                    <li><a id="name" style="padding-top:30px">@User.Identity.Name</a></li>
+
+                    if (Model["rol"] != "" && Model["rol"] != null)
+                    {
+                        <li><a id="rolUser" style="padding-top:30px;">@Model["rol"]</a></li>
+                    }
+
+                    <li><a id="doc" target="_blank" style="padding-top:30px" href="/Manual/Index?rol=@Model["rol"]"><i class="fa fa-question-circle-o" aria-hidden="true"></i></a></li>
+                    
+                    <li><a style="padding-top:30px" href="/Usuarios/ModificarMiPerfil/@Model["idUser"]"><i class="fa fa-cog" aria-hidden="true"></i></a></li>
+                    <li><a style="padding-top:30px; padding-bottom:30px" href="/Session/Cerrar">Cerrar</a></li>
+                }
+            </ul>
+        </div>
+         }
+    </div>
+</div>

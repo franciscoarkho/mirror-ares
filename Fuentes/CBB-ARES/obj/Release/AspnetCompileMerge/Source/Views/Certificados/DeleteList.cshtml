@@ -1,0 +1,56 @@
+﻿@model IEnumerable<CBB_ARES.Models.Certificado>
+
+@{
+    ViewBag.Title = "Eliminar una lista de certificados";
+}
+
+<h2>Eliminar certificados</h2>
+
+<h3>¿Esta seguro que quiere eliminar esos certificados?</h3>
+<div>
+    <hr />
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content">
+                <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                    <thead>
+                        <tr class="active">
+                            <th>
+                                @Html.DisplayNameFor(model => model.nombre)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.sucursal)
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+            {
+                            <tr>
+                                <td>
+                                    <a href="/Certificados/Details/@Html.DisplayFor(modelItem => item.id)">
+                                        @Html.DisplayFor(modelItem => item.nombre)
+                                    </a>
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.sucursal)
+                                </td>
+                                
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="btn-group form-actions no-color">
+            <input type="submit" name="DeleteList" value="Eliminar" class="btn btn-default" />
+            <a class="btn btn-default" href="/Certificados?idLab=@ViewBag.idLab">Volver a lista</a>
+        </div>
+    }
+</div>

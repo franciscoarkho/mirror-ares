@@ -1,0 +1,24 @@
+1
+ Página principal
+ index.html
+2
+ 1. Inicio Sesion
+ inicio_sesion.html
+3
+ 2. Recuperar clave
+ recuperar_clave.html
+4
+ 3. Ingreso al Menu
+ ingreso_al_menu.html
+5
+ 3.1. Menu Ingreso Muestra
+ menu_ingreso_muestra.html
+6
+ 3.1.1. Ingresar Muestra
+ ingresar_muestra.html
+7
+ 3.1.2. Filtrar y listar muestras
+ filtrar_y_listar_muestras.html
+8
+ 3.1.2.1. Ficha de muestra
+ ficha_de_muestra.html

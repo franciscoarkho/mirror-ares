@@ -1,0 +1,124 @@
+﻿@model IEnumerable<CBB_ARES.Models.Certificado>
+
+@{
+    ViewBag.Title = "Administrar certificados";
+}
+
+<div id="alert_placeholder"></div>
+
+<h2>Administrar certificados</h2>
+
+<div class="col-xs-12" style="height: 20px;"></div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-2 col-sm-2"></div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>Razón social:</b> @ViewBag.razonLab</div>
+            <div class="row"><b>RUT:</b> @ViewBag.rutLab</div>
+            <div class="row"><b>Téléfono:</b> @ViewBag.telefonoLab</div>
+            <div class="row"><b>Contacto:</b> @ViewBag.contactLab</div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>E-mail:</b> @ViewBag.emailLab</div>
+            <div class="row"><b>Dirección:</b> @ViewBag.direccionLab</div>
+            <div class="row"><b>Comuna:</b> @ViewBag.comunaLab</div>
+            <div class="row"><b>Cuidad:</b> @ViewBag.cuidadLab</div>
+        </div>
+        <div class="col-md-1">
+            @if (!(ViewBag.pathToIcon == null) && !(ViewBag.pathToIcon == ""))
+            {
+                <img class="img-responsive" src="@Url.Content(ViewBag.pathToIcon)" alt="icono" />
+            }
+        </div>
+    </div>
+</div>
+
+<div id="idLab" value="@ViewBag.idLab" style="display:none" ;></div>
+
+
+<div class="col-xs-12" style="height: 20px;"></div>
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-xs-3 col-md-2 col-md-offset-3">
+            <a href="@Url.Action("Create","Certificados", new { idLab = ViewBag.idLab })">
+                <figure>
+                    <i class="fa fa-plus fa-2x" aria-hidden="true"></i>
+                    <figcaption>Agregar nuevo</figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="col-md-2 col-xs-3">
+            <a id="editCertif" href="#">
+                <figure>
+                    <i class="fa fa-pencil fa-2x" aria-hidden="true"></i>
+                    <figcaption>Modificar</figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="col-md-2 col-xs-3">
+            <a id="deleteCertif" href="#">
+                <figure>
+                    <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+                    <figcaption>Eliminar</figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content">
+            <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                <thead>
+                    <tr class="active">
+                        <th><input type="checkbox" id="select_all" /></th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.nombre)
+                        </th>
+                        <th>@Html.DisplayNameFor(model => model.sucursal)</th>
+                        <th>Descargar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+            {
+                        <tr>
+                            <td><input name="sel" value="@Html.DisplayFor(modelItem => item.id)" type="checkbox" /></td>
+                            <td>
+                                    @Html.DisplayFor(modelItem => item.nombre)
+                            </td>
+                            <td>@Html.DisplayFor(modelItem => item.sucursal)</td>
+                            <td><a href="@Html.DisplayFor(modelItem => item.pathToFile)"><i class="fa fa-download fa-1x" aria-hidden="true"></i></a></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-xs-12" style="height:20px;"></div>
+
+
+<div class="btn-group">
+    <button class="btn btn-default" onclick="goBack()">Atrás</button>
+    @if (User.IsInRole("AdminLab"))
+    {
+        <a class="btn btn-default" href="@Url.Action("IndexFromLab", "Usuarios", new { idLab = ViewBag.idLab })">Mi Laboratorio</a>
+        @*<a class="btn btn-default" href="/Laboratorios/Details/@ViewBag.idLab">Mi Laboratorio</a>*@
+    }
+    @if (User.IsInRole("AdminAres"))
+    {
+        <a class="btn btn-default" href="/Laboratorios/Index">Lista de laboratorios</a>
+    }
+</div>
+
+<script src="~/Scripts/Laboratorios/certificadosIndex.js"></script>

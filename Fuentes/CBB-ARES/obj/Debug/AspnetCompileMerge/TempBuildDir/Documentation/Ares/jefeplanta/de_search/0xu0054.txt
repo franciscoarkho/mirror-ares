@@ -1,0 +1,8 @@
+TAL
+ 6
+TAMAÑO
+ 5
+TERMINAR
+ 4
+TIPO
+ 5

@@ -1,0 +1,80 @@
+﻿@model IEnumerable<CBB_ARES.Models.ContactoObra>
+
+@{
+    ViewBag.Title = "Eliminar una lista de contactos";
+}
+
+<h2>Eliminar contacto</h2>
+
+<h3>¿Esta seguro que quiere eliminar esos contactos?</h3>
+<div>
+  
+    <hr />
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content">
+                <table id="tableCRUD" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                    <thead>
+                        <tr class="active">
+                            <th>
+                                @Html.DisplayNameFor(model => model.nombre)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.obra.nombreObra)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.email)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.telefono)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.cargo)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.estado)
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+            {
+                            <tr>
+                                <td>
+                                    <a href="/ContactoObras/Details/@Html.DisplayFor(modelItem => item.idContactoObra)">
+                                        @Html.DisplayFor(modelItem => item.nombre)
+                                    </a>
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.obra.nombreObra)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.email)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.telefono)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.cargo)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.estado)
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color btn-group">
+            <a class="btn btn-default" href="/Obras/Index">Volver a lista de obras</a>
+            <a class="btn btn-default" href="/ContactoObras/Index?idObra=@ViewBag.idObra">Volver a lista de contactos</a>
+            <input type="submit" value="Eliminar" class="btn btn-default" />
+        </div>
+    }
+</div>

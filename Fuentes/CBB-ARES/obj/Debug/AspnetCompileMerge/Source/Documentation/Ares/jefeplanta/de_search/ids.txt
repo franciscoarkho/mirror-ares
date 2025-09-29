@@ -1,0 +1,18 @@
+1
+ Página principal
+ index.html
+2
+ 1. Inicio Sesion
+ inicio_sesion.html
+3
+ 2. Recuperar clave
+ recuperar_clave.html
+4
+ 3. Ingreso Menu 
+ ingreso_menu_.html
+5
+ 3.1. Analisis de Resultado 
+ analisis_de_resultado_.html
+6
+ 3.1.1. Visualizar resultados
+ visualizar_resultados.html

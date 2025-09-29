@@ -1,0 +1,16 @@
+U
+ 6
+UN
+ 6,3
+UNA
+ 6,7
+UNO
+ 7
+USANDO
+ 6
+USUARIO
+ 6,4,3,2
+UTILIZADO
+ 6
+UTILIZAR
+ 7

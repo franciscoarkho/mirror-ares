@@ -1,0 +1,56 @@
+﻿@model CBB_ARES.Models.LaboratorioViewModel
+
+
+
+
+
+@if (Model.usuarios.Count.Equals(0))
+{
+    <h4 class="text-center">No hay usuarios inscritos en este laboratorio.</h4>
+}
+else
+{
+    <h4 class="text-center">Usuarios del laboratorio</h4>
+
+    <div class="col-xs-12" style="height:20px;"></div>
+
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content">
+                @*<div class="panel panel-default">*@
+                    <table id="tableUsersLab" class="table table-hover table-bordered" cellspacing="0" width="100%">
+                        <thead>
+                            <tr class="active">
+                                @*<th><input type="checkbox" id="select_all" /></th>*@
+                                <th>Usuario</th>
+                                <th>Email usuario</th>
+                                <th>Téléfono usuario</th>
+                                <th>Rol usuario</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @for (var i = 0; i < Model.usuarios.Count; i++)
+                            {
+                                <tr>
+                                    @*<td><input id="test" name="seel" value="@i" type="checkbox" /></td>*@
+                                    <td class="td_usuario">@Html.DisplayFor(model => model.usuarios[i].usuario)</td>
+                                    <td class="td_email">@Html.DisplayFor(model => model.usuarios[i].email)</td>
+                                    <td class="td_telefono">@Html.DisplayFor(model => model.usuarios[i].telefono)</td>
+                                    <td class="td_rol">@Html.DisplayFor(model => model.usuarios[i].rol)</td>
+                                    <td class="td_estado">@Html.DisplayFor(model => model.usuarios[i].estado)</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                @*</div>*@
+            </div>
+        </div>
+    </div>
+}
+
+
+<div class="col-xs-12" style="height:10px;"></div>
+
+<br />
+<br />

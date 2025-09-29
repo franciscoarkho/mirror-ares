@@ -1,0 +1,2373 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Este archivo se usa en el proceso de publicación y empaquetado del proyecto web. Para personalizar el comportamiento de este proceso,
+edite el archivo MSBuild. Visite https://go.microsoft.com/fwlink/?LinkID=208121 para obtener más información. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>\\172.31.7.34\ares_v2</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="ApplicationInsights.config">
+      <publishTime>10/23/2018 09:48:53</publishTime>
+    </File>
+    <File Include="ares.log">
+      <publishTime>03/26/2020 00:43:31</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>10/10/2018 11:43:38</publishTime>
+    </File>
+    <File Include="bin/APIAPA.dll">
+      <publishTime>10/08/2018 13:37:51</publishTime>
+    </File>
+    <File Include="bin/ApplicationInsights.config">
+      <publishTime>10/23/2018 09:48:53</publishTime>
+    </File>
+    <File Include="bin/cbb-ares.DistribQuerys.dll">
+      <publishTime>03/30/2020 00:40:17</publishTime>
+    </File>
+    <File Include="bin/cbb-ares.DistribQuerys.dll.config">
+      <publishTime>10/23/2018 09:42:08</publishTime>
+    </File>
+    <File Include="bin/cbb-ares.DistribQuerys.pdb">
+      <publishTime>03/30/2020 00:40:17</publishTime>
+    </File>
+    <File Include="bin/CBB-ARES.dll">
+      <publishTime>04/01/2020 16:15:01</publishTime>
+    </File>
+    <File Include="bin/CBB-ARES.dll.config">
+      <publishTime>03/13/2020 08:27:15</publishTime>
+    </File>
+    <File Include="bin/CBB-ARES.pdb">
+      <publishTime>04/01/2020 16:15:01</publishTime>
+    </File>
+    <File Include="bin/conn.dat">
+      <publishTime>10/08/2018 14:21:54</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>10/10/2018 11:43:40</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>10/10/2018 11:43:41</publishTime>
+    </File>
+    <File Include="bin/EPPlus.dll">
+      <publishTime>10/10/2018 11:43:46</publishTime>
+    </File>
+    <File Include="bin/log4net.config">
+      <publishTime>03/13/2020 08:25:16</publishTime>
+    </File>
+    <File Include="bin/log4net.dll">
+      <publishTime>10/10/2018 11:43:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Agent.Intercept.dll">
+      <publishTime>10/10/2018 11:43:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.DependencyCollector.dll">
+      <publishTime>10/10/2018 11:43:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.PerfCounterCollector.dll">
+      <publishTime>10/10/2018 11:43:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.ServerTelemetryChannel.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Web.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.WindowsServer.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationInsights.dll">
+      <publishTime>10/10/2018 11:43:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.Identity.Core.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.Identity.EntityFramework.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.Identity.Owin.dll">
+      <publishTime>10/10/2018 11:43:49</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>10/10/2018 11:43:51</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Host.SystemWeb.dll">
+      <publishTime>10/10/2018 11:43:53</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.Cookies.dll">
+      <publishTime>10/10/2018 11:43:53</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.dll">
+      <publishTime>10/10/2018 11:43:53</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.Facebook.dll">
+      <publishTime>10/10/2018 11:43:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.Google.dll">
+      <publishTime>10/10/2018 11:43:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.MicrosoftAccount.dll">
+      <publishTime>10/10/2018 11:43:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.OAuth.dll">
+      <publishTime>10/10/2018 11:43:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.Twitter.dll">
+      <publishTime>10/10/2018 11:43:54</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>10/10/2018 11:43:55</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>10/10/2018 11:44:06</publishTime>
+    </File>
+    <File Include="bin/Owin.dll">
+      <publishTime>10/10/2018 11:44:07</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>10/10/2018 11:43:52</publishTime>
+    </File>
+    <File Include="bin/System.ValueTuple.dll">
+      <publishTime>10/10/2018 11:44:07</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>10/10/2018 11:43:51</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>10/10/2018 11:43:50</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>10/10/2018 11:43:50</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>10/10/2018 11:43:50</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>10/10/2018 11:43:51</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>10/10/2018 11:43:51</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>10/10/2018 11:43:51</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>10/10/2018 11:44:07</publishTime>
+    </File>
+    <File Include="CBB-ARES.csproj.vspscc">
+      <publishTime>10/23/2018 09:18:10</publishTime>
+    </File>
+    <File Include="CBB-ARES.sln">
+      <publishTime>10/10/2018 11:43:00</publishTime>
+    </File>
+    <File Include="Content/ajax-loader.gif">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/azul del notepad.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/banner.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/barrazul.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/CBB_logo_web.png">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/css/font-awesome.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/css/font-awesome.min.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/css/modal.css">
+      <publishTime>10/10/2018 11:43:02</publishTime>
+    </File>
+    <File Include="Content/dataTable.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/fontawesome-webfont.eot">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/fontawesome-webfont.svg">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/fontawesome-webfont.ttf">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/fontawesome-webfont.woff">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/fontawesome-webfont.woff2">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/fonts/FontAwesome.otf">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/imagen.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/less/animated.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/bordered-pulled.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/core.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/fixed-width.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/font-awesome.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/icons.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/larger.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/list.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/mixins.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/path.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/rotated-flipped.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/screen-reader.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/stacked.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/less/variables.less">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/loader.gif">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/loadingModals.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/logo.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/menú.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/Muestra_Certifs/Certif_122.pdf">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/notepad.png">
+      <publishTime>10/10/2018 11:43:01</publishTime>
+    </File>
+    <File Include="Content/pagination.css">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/plantilla_model/resultados.xlsx">
+      <publishTime>10/23/2018 09:46:04</publishTime>
+    </File>
+    <File Include="Content/scss/font-awesome.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_animated.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_bordered-pulled.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_core.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_fixed-width.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_icons.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_larger.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_list.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_mixins.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_path.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_rotated-flipped.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_screen-reader.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_stacked.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/scss/_variables.scss">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>10/23/2018 09:46:04</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/Formato Tipo CDH.xlsx">
+      <publishTime>03/25/2020 19:41:41</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/Formato.xlsx">
+      <publishTime>03/25/2020 19:41:41</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/FormatTemplate.xlsx">
+      <publishTime>03/26/2020 00:16:18</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/laboratorios.xlsx">
+      <publishTime>10/23/2018 09:46:04</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/reporte.xlsx">
+      <publishTime>03/26/2020 00:43:29</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/resultados.xlsx">
+      <publishTime>10/10/2018 12:24:04</publishTime>
+    </File>
+    <File Include="Content/tmp_excels/tmpResultToCheck.xlsx">
+      <publishTime>10/10/2018 13:20:09</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/administar_obras.html">
+      <publishTime>10/23/2018 09:43:39</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/administrador_laboratorio.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/administrar_usuarios.html">
+      <publishTime>10/23/2018 09:43:39</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/agregar_contacto_obra.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/agregar_nuevo_laboratorio.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/agregar_usuario.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/analisis_de_resultado_.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/consultar_obra_por_numero.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/css/all.css">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/css/printed.css">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/custom.css">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0031.txt">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0032.txt">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0033.txt">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0034.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0035.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0041.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0042.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0043.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0044.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0045.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0046.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0047.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0048.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0049.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu004a.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu004c.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu004d.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu004e.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu004f.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0050.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0051.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0052.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0053.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0054.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0055.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0056.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/0xu0059.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/ids.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_search/prefixes.txt">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/de_style.css">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/drex_file_list">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/editar_contacto_obra.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/editar_laboratorio.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/editar_usuario.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/eliminar_contacto_de_obra.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/eliminar_laboratorio.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/eliminar_usuario.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/exportar.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administar_obras_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administar_obras_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administrador_laboratorio_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administrador_laboratorio_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administrador_laboratorio_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administrar_usuarios_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_administrar_usuarios_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_contacto_obra_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_contacto_obra_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_contacto_obra_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_contacto_obra_custom_4.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_nuevo_laboratorio_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_nuevo_laboratorio_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_nuevo_laboratorio_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_nuevo_laboratorio_custom_4.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_usuario_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_usuario_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_usuario_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_agregar_usuario_custom_4.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_analisis_de_resultado__custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_analisis_de_resultado__custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_consultar_obra_por_numero_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_consultar_obra_por_numero_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_contacto_obra_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_contacto_obra_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_contacto_obra_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_laboratorio_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_laboratorio_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_laboratorio_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_laboratorio_custom_4.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_laboratorio_custom_5.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_usuario_custom.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_usuario_custom_2.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_editar_usuario_custom_3.png">
+      <publishTime>10/23/2018 09:43:41</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_contacto_de_obra_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_contacto_de_obra_custom_2.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_contacto_de_obra_custom_3.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_laboratorio_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_laboratorio_custom_2.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_laboratorio_custom_3.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_usuario_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_usuario_custom_2.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_eliminar_usuario_custom_3.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_exportar_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_exportar_custom_2.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_index_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_ingreso_menu_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_ingreso_menu_custom_2.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_ingreso_menu_custom_3.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_inicio_de_sesion__custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_recuperar_clave_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/drex_visualizar_resultados_custom.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/interface-icons/delicious_logo.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/interface-icons/digg-button.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/interface-icons/interface-icons-sprite-8.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/interface-icons/interface-icons-sprite.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/search/loading.gif">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/splitter/splitter-sprite.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/tree/sprite.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/blocks/work-zone/header-bg.png">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/img/i/null.gif">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/index.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/ingreso_menu.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/inicio_de_sesion_.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/all.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/all2.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/drexplain.data.index.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/oembed.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/socialscript.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/js/tooltips.js">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/recuperar_clave.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminares/visualizar_resultados.html">
+      <publishTime>10/23/2018 09:43:40</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/administar_certificados.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/administrar_usuarios.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/anular_muestra.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/crear_usuarios.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/css/all.css">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/css/printed.css">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/custom.css">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0030.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0031.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0032.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0033.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0034.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0035.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0036.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0037.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0038.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0039.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0041.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0042.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0043.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0044.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0045.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0046.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0047.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0048.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0049.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu004a.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu004c.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu004d.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu004e.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu004f.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0050.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0051.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0052.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0053.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0054.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0055.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0056.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu0059.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu005a.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/0xu00da.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/ids.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_search/prefixes.txt">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/de_style.css">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/drex_file_list">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/eliminar_certificado.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/eliminar_usuarios.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ficha_de_muestra.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/filtrar_y_listar_muestras.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_administar_certificados_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_administrar_usuarios_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom_3.png">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_anular_muestra_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_crear_usuarios_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_crear_usuarios_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_crear_usuarios_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_crear_usuarios_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_certificado_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_certificado_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_certificado_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_usuarios_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_usuarios_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_eliminar_usuarios_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ficha_de_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ficha_de_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_filtrar_y_listar_muestras_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_index_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_7.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingresar_muestra_custom_8.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_7.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_1_custom_8.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_7.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_2_custom_8.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_7.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_8.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_3.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_4.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_5.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_6.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_7.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_8.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom_2.png">
+      <publishTime>10/23/2018 09:43:44</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom_3.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom_4.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom_5.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_formulario_custom_6.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_menu_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_menu_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_ingreso_menu_custom_3.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_inicio_de_sesion_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_administrador_laboratorio_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_administrador_laboratorio_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_ingreso_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_ingreso_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_ingreso_resultados_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_menu_ingreso_resultados_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificar_certificado__custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificar_certificado__custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificar_certificado__custom_3.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificar_certificado__custom_4.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificar_certificado__custom_5.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificicar_usuario_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificicar_usuario_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_modificicar_usuario_custom_3.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_nuevo_certificado_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_nuevo_certificado_custom_2.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_nuevo_certificado_custom_3.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_nuevo_certificado_custom_4.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_nuevo_certificado_custom_5.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/drex_recuperar_clave_custom.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/interface-icons/delicious_logo.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/interface-icons/digg-button.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/interface-icons/interface-icons-sprite-8.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/interface-icons/interface-icons-sprite.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/search/loading.gif">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/splitter/splitter-sprite.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/tree/sprite.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/blocks/work-zone/header-bg.png">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/img/i/null.gif">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/index.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingresar_muestra.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_excel_1.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_excel_2.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_excel_caso_actualizacion_modo_de_ejempplo.html">
+      <publishTime>10/23/2018 09:43:42</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_excel_caso_fallo_modo_de_ejempplo.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_formulario.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/ingreso_menu.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/inicio_de_sesion.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/all.js">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/all2.js">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/drexplain.data.index.js">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/oembed.js">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/socialscript.js">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/js/tooltips.js">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/menu_administrador_laboratorio.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/menu_ingreso_muestra.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/menu_ingreso_resultados.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/modificar_certificado_.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/modificicar_usuario.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/nuevo_certificado.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/adminlab/recuperar_clave.html">
+      <publishTime>10/23/2018 09:43:43</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/css/all.css">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/css/printed.css">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/custom.css">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0031.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0032.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0033.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0034.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0035.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0036.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0041.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0042.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0043.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0044.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0045.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0046.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0047.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0048.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0049.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu004c.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu004d.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu004e.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu004f.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0050.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0051.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0052.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0053.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0054.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0055.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0056.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu0059.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/0xu005a.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/ids.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_search/prefixes.txt">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/de_style.css">
+      <publishTime>10/23/2018 09:43:53</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/drex_file_list">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_index_custom.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_2.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_3.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_4.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_5.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_6.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_7.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_actualizacion_modo_de_ejempplo_custom_8.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom.png">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_2.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_3.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_4.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_5.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_6.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_7.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_caso_fallo_modo_de_ejempplo_custom_8.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_2.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_3.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_4.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_5.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_6.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_7.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_excel_custom_8.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom_2.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom_3.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom_4.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom_5.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_formulario_custom_6.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_menu_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_menu_custom_2.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_ingreso_menu_custom_3.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_iniciar_sesion_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_menu_ingreso_resultados_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_menu_ingreso_resultados_custom_2.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/drex_recuperar_clave_custom.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/interface-icons/delicious_logo.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/interface-icons/digg-button.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/interface-icons/interface-icons-sprite-8.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/interface-icons/interface-icons-sprite.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/search/loading.gif">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/splitter/splitter-sprite.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/tree/sprite.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/blocks/work-zone/header-bg.png">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/img/i/null.gif">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/index.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/ingreso_excel.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/ingreso_excel_caso_actualizacion_modo_de_ejempplo.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/ingreso_excel_caso_fallo_modo_de_ejempplo.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/ingreso_formulario.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/ingreso_menu.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/iniciar_sesion.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/all.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/all2.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/drexplain.data.index.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/oembed.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/socialscript.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/js/tooltips.js">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/menu_ingreso_resultados.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/ingresoresultado/recuperar_clave.html">
+      <publishTime>10/23/2018 09:43:54</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/analisis_de_resultado_.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/css/all.css">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/css/printed.css">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/custom.css">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0031.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0032.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0033.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0041.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0042.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0043.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0044.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0045.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0046.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0047.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0048.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0049.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu004a.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu004c.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu004d.txt">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu004e.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu004f.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0050.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0051.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0052.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0053.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0054.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0055.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0056.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/0xu0059.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/ids.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_search/prefixes.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/de_style.css">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/drex_file_list">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_analisis_de_resultado__custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_analisis_de_resultado__custom_2.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_index_custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_ingreso_menu__custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_ingreso_menu__custom_2.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_ingreso_menu__custom_3.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_inicio_sesion_custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_recuperar_clave_custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/drex_visualizar_resultados_custom.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/interface-icons/delicious_logo.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/interface-icons/digg-button.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/interface-icons/interface-icons-sprite-8.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/interface-icons/interface-icons-sprite.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/search/loading.gif">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/splitter/splitter-sprite.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/tree/sprite.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/blocks/work-zone/header-bg.png">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/img/i/null.gif">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/index.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/ingreso_menu_.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/inicio_sesion.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/all.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/all2.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/drexplain.data.index.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/oembed.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/socialscript.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/js/tooltips.js">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/recuperar_clave.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/jefeplanta/visualizar_resultados.html">
+      <publishTime>10/23/2018 09:43:55</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/css/all.css">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/css/printed.css">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/custom.css">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0030.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0031.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0032.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0033.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0034.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0035.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0036.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0037.txt">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0038.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0039.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0041.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0042.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0043.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0044.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0045.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0046.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0047.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0048.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0049.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu004c.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu004d.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu004e.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu004f.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0050.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0051.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0052.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0053.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0054.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0055.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0056.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu0059.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/0xu00da.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/ids.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_search/prefixes.txt">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/de_style.css">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/drex_file_list">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/ficha_de_muestra.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/filtrar_y_listar_muestras.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ficha_de_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:57</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ficha_de_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_filtrar_y_listar_muestras_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_index_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_2.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_3.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_4.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_5.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_6.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_7.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingresar_muestra_custom_8.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingreso_al_menu_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingreso_al_menu_custom_2.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_ingreso_al_menu_custom_3.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_inicio_sesion_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_menu_ingreso_muestra_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/drex_recuperar_clave_custom.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/interface-icons/delicious_logo.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/interface-icons/digg-button.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/interface-icons/interface-icons-sprite-8.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/interface-icons/interface-icons-sprite.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/search/loading.gif">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/splitter/splitter-sprite.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/tree/sprite.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/blocks/work-zone/header-bg.png">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/img/i/null.gif">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/index.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/ingresar_muestra.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/ingreso_al_menu.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/inicio_sesion.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/all.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/all2.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/drexplain.data.index.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/oembed.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/socialscript.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/js/tooltips.js">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/menu_ingreso_muestra.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/tomamuestra/recuperar_clave.html">
+      <publishTime>10/23/2018 09:43:56</publishTime>
+    </File>
+    <File Include="Documentation/Ares/wxnext/alert.html">
+      <publishTime>10/23/2018 09:43:59</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>10/23/2018 09:45:23</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>10/23/2018 09:40:21</publishTime>
+    </File>
+    <File Include="log4net.config">
+      <publishTime>10/11/2018 16:43:00</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>10/23/2018 09:45:39</publishTime>
+    </File>
+    <File Include="Scripts/ai.0.22.9-build00167.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/ai.0.22.9-build00167.min.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/AnularMuestra/anular.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/Calendario/calendario.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/IngresoMuestra/Confirmacion.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/IngresoResultados/ExcelPaso1.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/IngresoResultados/ExcelPaso3.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/IngresoResultados/formPaso1.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/IngresoResultados/TableMuestraIngresoResultado.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/IngresoResultados/TableProbetasMuestra.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.map">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/Laboratorios/certificadosIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Laboratorios/laboratorioCreate.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Laboratorios/laboratorioEdit.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Laboratorios/laboratoriosIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.6.2.js">
+      <publishTime>10/23/2018 09:40:22</publishTime>
+    </File>
+    <File Include="Scripts/Muestras/muestrasIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/ObrasyContactos/contactoObraIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/ObrasyContactos/createContactoObra.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/ObrasyContactos/obrasIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/ObrasyContactos/TableContacts.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/ObrasyContactos/TableObras.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Reportes/generarReportes.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/respond.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/respond.min.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/Shared/bootstrapDataTable.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Shared/dataTable.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Shared/pagination.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/Shared/validaFile.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/table.js">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Scripts/Usuarios/usuariosCreateEdit.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Usuarios/usuariosIndex.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/Usuarios/usuariosIndexFromLab.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="Scripts/_references.js">
+      <publishTime>10/23/2018 09:42:48</publishTime>
+    </File>
+    <File Include="SQL_Script.sql">
+      <publishTime>03/12/2020 14:36:38</publishTime>
+    </File>
+    <File Include="Views/Certificados/Create.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Certificados/Delete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Certificados/DeleteList.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Certificados/Edit.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Certificados/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/ContactoObras/Create.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/ContactoObras/Delete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/ContactoObras/DeleteList.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/ContactoObras/Edit.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/ContactoObras/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/EstadoMuestras/AnularMuestra.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/EstadoMuestras/ImpossibleAnnular.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/Confirmacion.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/FichaMuestra.cshtml">
+      <publishTime>03/08/2020 20:20:13</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/Guia.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/Index.cshtml">
+      <publishTime>03/08/2020 22:03:17</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/MuestraExiste.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/IngresoMuestra/Probetas.cshtml">
+      <publishTime>03/08/2020 22:04:34</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/CertificadoCreationForm.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/Create.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/Delete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/DeleteList.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/Details.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/Edit.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/UsuariosCreationForm.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/UsuariosListAdd.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Laboratorios/UsuariosListDetailsEditDelete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Muestras/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Muestras/TableMuestra.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/Create.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/CreateUserWithoutObra.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Obras/Delete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/Details.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/Edit.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/TableContacts.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Obras/TableObras.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Reportes/CargaPlanta.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Reportes/GenerarReporte.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Reportes/ReporteExcel.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Reportes/ReporteTable.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/ExcelPaso1.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/ExcelPaso2.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/ExcelPaso3.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/ExcelPaso4.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Resultados/ExcelRejected.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Resultados/FormPaso1.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/TableMuestraIngresoResultado.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Resultados/TableProbetasMuestra.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Session/ContrasenaIncorrecta.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Session/Iniciar.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Session/Recuperar.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Session/UsuarioDesactivado.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Shared/Lockout.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Shared/_Filtrador.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>04/01/2020 18:44:00</publishTime>
+    </File>
+    <File Include="Views/Shared/_LoginPartial.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Shared/_Navbar.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Shared/_Paginador.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Usuarios/Create.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/CreateFromLab.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/Delete.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/DeleteList.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/DeleteOwnPerfil.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Views/Usuarios/Details.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/Edit.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/EditFromLab.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/Index.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/IndexFromLab.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Usuarios/ModificarMiPerfil.cshtml">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>10/23/2018 09:46:52</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>10/23/2018 09:40:23</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>01/04/2020 15:54:18</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

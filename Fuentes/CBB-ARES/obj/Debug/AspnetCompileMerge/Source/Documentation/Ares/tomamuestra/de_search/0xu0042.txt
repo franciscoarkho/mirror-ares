@@ -1,0 +1,12 @@
+BIEN
+ 6
+BOTON
+ 6
+BOTÓN
+ 7,6,3,2
+BUSCARÁ
+ 6
+BUSQUEDA
+ 6
+BÚSQUEDA
+ 7,6

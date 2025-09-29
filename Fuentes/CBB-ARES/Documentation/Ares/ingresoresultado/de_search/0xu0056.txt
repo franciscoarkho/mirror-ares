@@ -1,0 +1,8 @@
+VALORES
+ 8,9,7
+VENTANA
+ 6,9,8,7
+VEZ
+ 9,8,7
+VISTA
+ 9,8,7

@@ -1,0 +1,463 @@
+﻿@model CBB_ARES.Models.ViewModels.FichaViewModel
+
+@{
+    ViewBag.Title = "FichaMuestra";
+    var id = Model.muestra.idMuestra;
+    var estado = Model.estadoMuestra.estado;
+    var url = Model.estadoMuestra.urlCertificado;
+}
+
+<h2>Ficha Muestra</h2>
+
+<style>
+    fieldset {
+        border-radius: 3px;
+        border: 2px solid black;
+        margin: 5px;
+        padding: 10px;
+    }
+</style>
+<div>
+    <fieldset>
+        <legend> Guia Despacho </legend>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>Guia Despacho</b>
+            </div>
+            <div class="col-md-5 col-xs-6">
+                @Html.DisplayFor(model => model.guia.numeroGuia)
+
+            </div>
+            <div class="col-md-2 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.guia.obra.codObra)</b>
+            </div>
+            <div class="col-md-2 col-xs-6">
+                @Html.DisplayFor(model => model.guia.obra.codObra)
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-3">
+                <b>Cliente:</b>
+            </div>
+            <div class="col-md-9 col-xs-9">
+                @Html.DisplayFor(model => model.guia.obra.nombreCliente)
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-3">
+                <b>@Html.DisplayNameFor(model => model.guia.obra.nombreObra)</b>
+            </div>
+            <div class="col-md-9 col-xs-9">
+                @Html.DisplayFor(model => model.guia.obra.nombreObra)
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-3">
+                <b>Dirección obra</b>
+            </div>
+            <div class="col-md-9 col-xs-9">
+                @Html.DisplayFor(model => model.guia.obra.direccionObra)
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-12">
+                <div class="col-md-6 col-xs-6" style="padding:0px 0px"><b>@Html.DisplayNameFor(model => model.guia.Centro)</b></div>
+                <div class="col-md-6 col-xs-6" style="padding:0px 0px">@Html.DisplayFor(model => model.guia.Centro)</div>
+            </div>
+            <div class="col-md-6 col-xs-12">
+                <div class="col-md-4 col-xs-6" style="padding:0px 0px"><b>@Html.DisplayNameFor(model => model.guia.codigoHormigon)</b></div>
+                <div class="col-md-4 col-xs-6" style="padding:0px 0px">@Html.DisplayFor(model => model.guia.codigoHormigon)</div>
+            </div>
+            <div class="col-md-3 col-xs-12">
+                <div class="col-md-4 col-xs-6" style="padding:0px 0px"><b>@Html.DisplayNameFor(model => model.guia.cantidad)</b></div>
+                <div class="col-md-8 col-xs-6" style="padding:0px 0px">@Html.DisplayFor(model => model.guia.cantidad) (m3)</div>
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-3">
+                <b>Operador Mixer</b>
+            </div>
+            <div class="col-md-3 col-xs-3">
+                @Html.DisplayFor(model => model.guia.chofer)
+            </div>
+        </div>
+    </fieldset>
+</div>
+
+<!--fin datos Guia-->
+<!--inicio datos Muestra-->
+<div>
+    <fieldset>
+        <legend> Datos de la Muestra </legend>
+        <!--incio mitad superior-->
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.fechaMuestra)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.fechaMuestra) - @Html.DisplayFor(model => model.muestra.horaMuestra)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b> @Html.DisplayNameFor(model => model.estadoMuestra.estado)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @if (Model.estadoMuestra.estado == false)
+                {
+                    <div class="text-danger">Anulada</div>
+                }
+                else
+                {
+                    <div>Vigente</div>
+                }
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.guia.hr_salida_planta)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.guia.hr_salida_planta)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.horaInicioDescrga)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.horaInicioDescrga)
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b> @Html.DisplayNameFor(model => model.muestra.numeroMuestra)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.numeroMuestra)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.tipoCompactacion)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.tipoCompactacion)
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.tAmbiente)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.tAmbiente)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.tHormigon)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.tHormigon)
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.tipoProbeta)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.tipoProbeta)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.aditivo)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.aditivo)
+            </div>
+        </div>
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.asentamiento)</b>
+            </div>
+            <div class="col-md-3 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.asentamiento)
+            </div>
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.curadoEnObra)</b>
+            </div>
+            <div class="col-md-3 col-xs-6" style="padding-left: 0px;">
+                <div class="col-md-4 col-xs-4">
+                    @Html.DisplayFor(model => model.muestra.curadoEnObra)
+                </div>
+                <div class="col-md-4 col-xs-4">
+                    @Html.DisplayFor(model => model.muestra.TaguaCiba)
+                </div>
+                <div class="col-md-4 col-xs-4">
+                    @Html.DisplayFor(model => model.muestra.numeroCiba)
+                </div>
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.ColocadoEn)</b>
+            </div>
+            <div class="col-md-9 col-xs-6">
+                @Html.DisplayTextFor(model => model.muestra.ColocadoEn)
+            </div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+            <div class="col-md-3 col-xs-6">
+                <b>@Html.DisplayNameFor(model => model.muestra.muestreadoPor)</b>
+            </div>
+            <div class="col-md-5 col-xs-6">
+                @Html.DisplayFor(model => model.muestra.muestreadoPor)
+
+            </div>
+            <div class="col-md-2 col-xs-6" style="padding-left:0px">
+                <div class="col-md-6 col-xs-6">
+                    <b>Llegada:</b>
+                </div>
+                <div class="col-md-6 col-xs-6">
+                    @Html.DisplayFor(model => model.muestra.horaLlegada)
+                </div>
+            </div>
+            <div class="col-md-2 col-xs-6">
+                <div class="col-md-6 col-xs-6">
+                    <b>
+                        @*@Html.DisplayNameFor(model => model.muestra.horaSalida)*@
+                        Salida:
+                    </b>
+                </div>
+                <div class="col-md-6 col-xs-6">
+                    @Html.DisplayFor(model => model.muestra.horaSalida)
+                </div>
+            </div>
+        </div>
+        <!--fin mitad superior-->
+        <div class="row">
+            <!--inicio mitad izquerda inferior-->
+            <div class="col-md-6 col-xs-6" style="margin-top:10px">
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-5 col-xs-5">
+                        <b>Ensayo presenciado por:</b>
+                    </div>
+                    <div class="col-md-3 col-xs-3">
+                        <div class="col-md-1 col-xs-1" style="padding-left: 0px; padding-right: 0px;">
+                            @Html.DisplayFor(model => model.muestra.mixero)
+                        </div>
+                        <div class="col-md-11 col-xs-11" style="padding-left: 10px; padding-right: 0px;">
+                            @Html.DisplayNameFor(model => model.muestra.mixero)
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-xs-4">
+                        <div class="col-md-1 col-xs-1" style="padding-left: 0px; padding-right: 0px;">
+                            @Html.DisplayFor(model => model.muestra.responsableObra)
+                        </div>
+                        <div class="col-md-11 col-xs-11" style="padding-left: 10px; padding-right: 0px;">
+                            @Html.DisplayNameFor(model => model.muestra.responsableObra)
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>Muestrase extrae a:</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.muestraSeExtraeA)
+                    </div>
+                </div>
+
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.NumeroCono)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.NumeroCono)
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.NumeroTermometro)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.NumeroTermometro)
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.NumeroFlexometro)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.NumeroFlexometro)
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.NumeroVibra)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.NumeroVibra)
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.NumeroSonda)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6">
+                        @Html.DisplayFor(model => model.muestra.NumeroSonda)
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.linkToCertificado)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6" style="text-align:left">
+                        <a href="@Model.muestra.linkToCertificado">@Model.muestra.linkToCertificado</a>
+                    </div>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <div class="col-md-6 col-xs-6">
+                        <b>@Html.DisplayNameFor(model => model.muestra.solicitante)</b>
+                    </div>
+                    <div class="col-md-6 col-xs-6" style="text-align:left">
+                       @Html.DisplayFor(model => model.muestra.solicitante)
+                    </div>
+                </div>
+            </div>
+            <!-- Fin mitad izquerda inferior-->
+            <!-- Inicio mitad derecha  inferior-->
+            <div class="col-md-6 col-xs-6" style="margin-top:10px;padding-right: 30px;">
+                <div class="row">
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered" cellspacing="0" width="100%">
+                            <thead>
+                                <tr class="active" style="font-size:11px">
+                                    <th class="col-md-2 col-xs-2">
+                                        #Probeta
+                                    </th>
+                                    <th class="col-md-3 col-xs-3">
+                                        Edad Ensayo días
+                                    </th>
+                                    <th class="col-md-2 col-xs-2">
+                                        Ensayo
+                                    </th>
+                                    <th class="col-md-2 col-xs-2">
+                                        Densidad
+                                    </th>
+                                    <th class="col-md-3 col-xs-3">
+                                        F. Ensayo
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model == null)
+                            {
+                            }
+                            else
+                            {
+                                foreach (var item in Model.muestra.probeta)
+                                {
+
+                                        <tr style="font-size:11px">
+                                            <td class="col-md-2 col-xs-2">
+                                                @Html.DisplayFor(modelItem => item.numeroProbeta)
+                                            </td>
+                                            <td class="col-md-3 col-xs-3">
+                                                @Html.DisplayFor(modelItem => item.edadEnsayo)
+                                            </td>
+                                            <td class="col-md-2 col-xs-2">
+                                                @Html.DisplayFor(modelItem => item.resistencia)
+                                            </td>
+                                            <td class="col-md-2 col-xs-2">
+                                                @Html.DisplayFor(modelItem => item.densidad)
+                                            </td>
+                                            <td class="col-md-3 col-xs-3">
+                                                @Html.DisplayFor(modelItem => item.fechaEnsayo)
+                                            </td>
+                                        </tr>
+                                }
+                            }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-3 col-xs-3">
+                        <b>@Html.DisplayNameFor(model => model.muestra.cantidadMuestras)</b>
+                    </div>
+                    <div class="col-md-3 col-xs-3">
+                        @Html.DisplayTextFor(model => model.muestra.cantidadMuestras)
+                    </div>
+                </div>
+            </div>
+            <!--Fin mitad derecha  inferior-->
+        </div>
+    </fieldset>
+</div>
+<!--fin datos Muestra-->
+@if (Model.estadoMuestra.estado == false)
+{
+
+    <div>
+        <fieldset>
+            <legend> Datos de Anulación  </legend>
+            <div class="row" style="margin-top:10px">
+                <div class="col-md-1 col-xs-1">
+                    <b>Motivo</b>
+                </div>
+                <div class="col-md-4 col-xs-4">
+                    @Html.DisplayFor(model => model.estadoMuestra.observacion)
+                </div>
+                <div class="col-md-2 col-xs-2">
+                   <b>Fecha de anulación</b>
+                </div>
+                <div class="col-md-2 col-xs-2">
+                    @Html.DisplayFor(model => model.estadoMuestra.fechaAnulacion)
+                </div>
+                <div class="col-md-3 col-xs-3">
+                    @if (estado == true)
+                { <a> Certificado de anulación</a> }
+                else
+                {
+                @Html.ActionLink("Certificado de Anulación", "Descarga", "EstadoMuestras",  new { ruta = url }, null)
+                }
+
+                </div>
+            </div>
+
+        </fieldset>
+    </div>
+
+}
+
+<div class="container">
+    <div class="row stylish-panel text-center">
+        <div class="col-md-8 col-xs-3 hidden-xs"></div>
+        
+        <div class="col-md-2 col-xs-3">
+            @if (estado == true && User.IsInRole("AdminLab"))
+            {
+                <a id="cancel" href="/EstadoMuestras/AnularMuestra?Num=@id">
+                    <i class="fa fa-ban fa-3x" aria-hidden="true"></i>
+                    <figcaption>Anular Muestra </figcaption>
+                </a>
+            }
+        </div>
+
+        <div class="col-md-2 col-xs-3">
+            <a id="print" onclick="window.print();">
+                <i class="fa fa-print fa-3x" aria-hidden="true" ></i>
+                <figcaption>Imprimir</figcaption>
+
+            </a>
+        </div>
+    </div>
+</div>
+@if (User.IsInRole("AdminAres")){
+<div class="form-group btn-group">
+    <a href="@Url.Action("Index","Laboratorios")" class="btn btn-default">Volver listado de laboratorios</a>
+</div>
+}else{
+<div class="form-group btn-group">
+    <a onclick="goBack()" class="btn btn-default">Volver listado muestras</a>
+</div>
+}
+

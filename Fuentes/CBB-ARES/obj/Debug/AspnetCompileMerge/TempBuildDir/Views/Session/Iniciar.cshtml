@@ -1,0 +1,92 @@
+﻿@model CBB_ARES.Models.LoginViewModel
+
+@{
+    ViewBag.Title = "Iniciar";
+}
+
+
+<div class="container">&nbsp;
+
+    <div class="container" style="overflow-x:no-display">
+        <img src="~/Content/banner.png" class="img-responsive"  alt="" title="" />
+    </div>
+
+    <div class="container">
+        <span style="width:25px;">&nbsp;</span>
+    </div>
+
+    <div class="container">
+            <div class="col-md-1 hidden-sm hidden-xs" style="text-align:right; width:40px; padding-left:0px;">
+                <img src="~/Content/menú.png" />
+            </div>
+
+            <div class="col-md-11" style="padding-left:0;">
+                <div class="col-md-12" style="padding-left:0px;">
+                    <div class="form-horizontal">
+                        <div class="col-md-12 hidden-sm hidden-xs" style="height:2px; background-color:#149B5A; padding-left:0;"></div>
+                        <div class="col-md-12" style="height:45px;"></div>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="col-md-10 col-xs-12">
+                        @using (Html.BeginForm())
+                        {
+                            <div class="form-horizontal">
+
+                                @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                                <div class="form-group">
+                                    <div class="col-md-11 col-md-offset-1 col-xs-12" style="padding-left:20px;">
+                                        @Html.EditorFor(model => model.usuario, new { htmlAttributes = new { @class = "form-control", placeholder = Html.DisplayNameFor(n => n.usuario) } })
+                                        @Html.ValidationMessageFor(model => model.usuario, "", new { @class = "text-danger" })
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="col-md-11 col-md-offset-1 col-xs-12" style=" padding-left:20px;">
+                                        @Html.EditorFor(model => model.clave, new { htmlAttributes = new { @class = "form-control", placeholder = Html.DisplayNameFor(n => n.clave) } })
+                                        @Html.ValidationMessageFor(model => model.clave, "", new { @class = "text-danger" })
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="col-md-2 col-md-offset-1 col-xs-9 col-sm-2 " style="padding-left:20px;">
+                                        @Html.LabelFor(model => model.recordarme, htmlAttributes: new { @class = "control-label col-md-2" })
+                                    </div>
+                                    <div class="col-md-1 col-xs-2 col-sm-1">
+                                        <div class="checkbox">
+                                            @Html.EditorFor(model => model.recordarme)
+                                            @Html.ValidationMessageFor(model => model.recordarme, "", new { @class = "text-danger" })
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 col-sm-4 col-xs-12">
+                                        <a class="col-md-9 col-sm-11 col-xs-11 col-xs-offset-1 control-label" href="~/Session/Recuperar">Recuperar clave</a>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="col-md-4"></div>
+                                    <div class="col-md-4">
+                                        <button type="submit" class="btn btn-success">
+                                            <span class="glyphicon glyphicon-log-in"></span> Iniciar
+                                        </button>
+                                    </div>
+                                    <div class="col-md-4"></div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    <div class="col-md-2 hidden-sm hidden-xs">
+                        <img src="~/Content/notepad.png" />
+                    </div>
+                </div>                
+            </div>
+        </div>
+
+
+
+    </div>
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}
+
+
+
+

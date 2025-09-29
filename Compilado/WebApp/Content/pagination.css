@@ -1,0 +1,17 @@
+﻿.btnBuscadorGeneral {
+    cursor: pointer;
+}
+.btnOrdenar {
+    color: #555;
+    font-weight: bold;
+    border-radius: 0;
+    background-color: transparent;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border-color: transparent;
+}
+    .btnOrdenar:hover {
+        color: #157ab5;
+        text-decoration: underline;
+        background-color: transparent;
+    }

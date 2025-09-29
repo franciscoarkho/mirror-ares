@@ -1,0 +1,115 @@
+﻿@model CBB_ARES.Models.ViewModels.ExcelResultadosViewModel
+
+@{
+    ViewBag.Title = "Paso 4";
+}
+
+<h2>Paso 4</h2>
+
+<p><b>Numero de lineas de su archivo :</b> @Model.numberOfRows</p>
+
+@if (Model.listErrors.Count() == 0)
+{
+    <p><b>No hay errores en su archivo.</b></p>
+}
+else
+{
+    <p><b>Lista de errores:</b></p>
+    <div class="fw-container">
+        <div class="fw-body">
+            <div class="content" style="overflow-x:auto">
+                <table class="table table-hover table-bordered" cellspacing="0">
+                    <thead>
+                        <tr class="active">
+                            <td>#Linea archivo</td>
+                            <td>Muestra encontrada</td>
+                            <td>Tipo de error</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @for (int i = 0; i < Model.listErrors.Count(); i++)
+                        {
+                            <tr>
+                                <td>@Model.listErrors.ElementAt(i).linea</td>
+                                @if (Model.listErrors.ElementAt(i).muestraInList)
+                                {
+                                    <td>Si</td>
+                                    <td> @Model.listErrors.ElementAt(i).mensaje.ToString() </td>
+                                }
+                                else
+                                {
+                                    <td>No</td>
+                                    <td>Formato del numero de muestra incorrecto o muestra no encontrada en la base de datos.</td>
+                                }
+
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+
+<p><b>Resumen (nuevos datos y datos cambiados):</b></p>
+<div class="fw-container">
+    <div class="fw-body">
+        <div class="content" style="overflow-x:auto">
+            <table class="table table-hover table-bordered">
+                <thead>
+                    <tr class="active">
+                        <td>Numero de muestra</td>
+                        <td>Tipo</td>
+                        <td>Edad Probeta</td>
+                        <td>Numero de probeta</td>
+                        <td>Nuevo valor</td>
+                        <td>Antiguo valor (para datos cambiados)</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.listChanges.Count(); i++)
+                    {
+                        <tr>
+                            <td>@Model.listChanges.ElementAt(i).numMuestra</td>
+                            @if (Model.listChanges.ElementAt(i).type == "R")
+                            {
+                                <td>Resistancia</td>
+                            }
+                            else
+                            {
+                                <td>Densidad</td>
+                            }
+                            <td>@Model.listChanges.ElementAt(i).edadProbeta</td>
+                            <td>@Model.listChanges.ElementAt(i).numProbeta</td>
+                            <td>@Model.listChanges.ElementAt(i).newValue</td>
+                            <td>@Model.listChanges.ElementAt(i).oldValue</td>
+                        </tr>
+                    }
+                    @for (int i = 0; i < Model.listNewValues.Count(); i++)
+                    {
+                        <tr>
+                            <td>@Model.listNewValues.ElementAt(i).numMuestra</td>
+                            @if (Model.listNewValues.ElementAt(i).type == "R")
+                {
+                                <td>Resistancia</td>
+                            }
+                            else
+                            {
+                                <td>Densidad</td>
+                            }
+                            <td>@Model.listNewValues.ElementAt(i).edadProbeta</td>
+                            <td>@Model.listNewValues.ElementAt(i).numProbeta</td>
+                            <td>@Model.listNewValues.ElementAt(i).newValue</td>
+                            <td></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px;"></div>
+<div class="btn-group">
+    <a href="@Url.Action("Index","Home")" class="btn btn-default">Volver a menu</a>
+</div>

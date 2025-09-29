@@ -1,0 +1,45 @@
+﻿@model CBB_ARES.Models.Usuario
+
+@{
+    ViewBag.Title = "Detalles del usuario";
+}
+
+<h2>Detalles del usuario</h2>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-2 col-sm-2"></div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>Nombre:</b> @Model.usuario</div>
+            <div class="row"><b>Rol:</b> @Model.rol</div>
+            <div class="row"><b>Téléfono:</b> @Model.telefono</div>
+            <div class="row"><b>Estado:</b> @if (Model.estado)
+            { <span>Activo</span>}
+            else {
+                <span>Inactivo</span>
+            }</div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="row"><b>E-mail:</b> @Model.email</div>
+            <div class="row"><b>Dirección:</b> @Model.direccion</div>
+            <div class="row"><b>Comuna:</b> @Model.comuna</div>
+            <div class="row"><b>Cuidad:</b> @Model.cuidad</div>
+        </div>
+    </div>
+</div>
+
+<div class="col-xs-12" style="height:20px"></div>
+
+<div class="btn-group">    
+    @if (User.IsInRole("AdminLab"))
+    {
+        <a class="btn btn-default" href="@Url.Action("EditFromLab", "Usuarios", new { idLab = Model.idLaboratorio, idUser = Model.idUser })">Modificar</a>
+        <a class="btn btn-default" href="@Url.Action("IndexFromLab","Usuarios", new { idLab = Model.idLaboratorio })">Volver a lista</a>
+    }
+    @if (User.IsInRole("AdminAres"))
+    {
+        <a class="btn btn-default" href="@Url.Action("Edit","Usuarios", new {id = Model.idUser})">Modificar</a>
+        <a class="btn btn-default" href="@Url.Action("Index","Usuarios")">Volver a lista</a>
+    }
+
+</div>
